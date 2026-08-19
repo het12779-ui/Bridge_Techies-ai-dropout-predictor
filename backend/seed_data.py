@@ -1,7 +1,8 @@
-from database import SessionLocal
+from database import SessionLocal, Base, engine
 from models import Student, AttendanceRecord, AcademicRecord, BehaviourRecord, SocioEconomicSignal, RiskScore, User
 from ml_engine import predict_dropout
 from auth import get_password_hash
+from init_db import init_database
 import uuid
 import random
 from datetime import datetime
@@ -13,6 +14,7 @@ NAMES = ["Aarav", "Vivaan", "Aditya", "Vihaan", "Arjun", "Sai", "Arnav", "Ayaan"
 SURNAMES = ['Kumar', 'Singh', 'Patel', 'Shah', 'Gupta', 'Sharma', 'Reddy', 'Nair', 'Desai', 'Mehta']
 
 def seed_database():
+    init_database()
     db = SessionLocal()
     
     if db.query(Student).first():
