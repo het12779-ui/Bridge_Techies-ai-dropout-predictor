@@ -1,0 +1,501 @@
+id,roll_number,name,email,department,batch_year,family_income_bracket,first_generation,current_pct,absence_streak,monday_pattern,semester_gpa,internal_test_avg,backlog_count,grade_trend,lms_login_recency_days,assignment_late_pct,library_visits_monthly,remedial_attendance_pct,fee_delay_streak,scholarship_status,commute_distance_km,dropped_out
+0c9facfa-e5f1-455e-a494-40d91d57e1e9,22BEIT001,Nikhil Gupta,nikhil.gupta1@ldrphackathon.edu.in,Information Technology,2022,2,True,96.3,0,False,7.18,72.4,0,improving,0,8.4,19,0.0,0,active,10.1,0
+42b49afd-b2d2-465c-9c4e-0607d922ab39,23BEIT002,Tanvi Trivedi,tanvi.trivedi2@ldrphackathon.edu.in,Information Technology,2023,2,True,84.9,0,False,8.03,78.9,0,improving,0,10.9,9,0.0,0,none,3.4,0
+894ed7c8-b6e7-41a1-8552-9275574c2ad7,24BECL003,Meera Joshi,meera.joshi3@ldrphackathon.edu.in,Civil Engineering,2024,3,True,66.1,2,False,5.68,55.4,1,stable,6,33.0,3,60.2,0,none,25.1,0
+57ebd522-0ee4-4e1e-aa71-cc5651eee987,23BECE004,Varun Raval,varun.raval4@ldrphackathon.edu.in,Computer Engineering,2023,2,True,95.3,0,False,7.18,78.2,0,improving,1,13.7,16,0.0,0,active,13.8,0
+22386a67-88dd-45bc-8db6-0859228aed5c,23BEME005,Neha Mehta,neha.mehta5@ldrphackathon.edu.in,Mechanical Engineering,2023,2,False,86.8,2,False,7.67,95.9,0,improving,0,11.3,9,0.0,0,active,13.3,0
+a0ab08df-9520-4151-9998-a8cccb8a0f82,22BEME006,Sakshi Raval,sakshi.raval6@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,69.7,2,False,6.23,57.4,1,declining,14,31.9,4,49.6,1,applied,33.8,0
+407a6f61-e18f-4d29-ad75-d63e2b8896d6,23BEEC007,Abhishek Verma,abhishek.verma7@ldrphackathon.edu.in,Electronics & Communication,2023,4,False,90.5,0,False,7.52,94.8,0,stable,0,9.0,21,0.0,0,active,4.0,0
+94703947-11fe-4374-82c0-b4647ba48c21,23BEEC008,Aryan Gupta,aryan.gupta8@ldrphackathon.edu.in,Electronics & Communication,2023,4,False,46.6,5,False,4.64,23.6,7,declining,29,58.3,3,33.8,2,applied,42.6,1
+b5d2760b-f4a8-4612-aeeb-8cf5963238ee,24BEME009,Utkarsh Bhatt,utkarsh.bhatt9@ldrphackathon.edu.in,Mechanical Engineering,2024,3,False,32.6,12,True,2.82,39.8,4,declining,14,95.3,2,2.5,3,delayed,41.8,1
+d9954977-b55d-468b-8e60-583d69a53ea9,25BECE010,Manish Pandya,manish.pandya10@ldrphackathon.edu.in,Computer Engineering,2025,4,False,44.9,10,True,4.42,47.6,3,declining,24,86.4,0,8.7,0,applied,32.9,1
+4e9997a2-b12a-4eef-9f0d-ec73b0cd0405,25BEEC011,Manish Sharma,manish.sharma11@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,79.0,2,False,9.62,94.1,0,stable,1,6.1,21,0.0,0,active,17.6,0
+f6375a98-c22a-434e-9c9e-61ba327b130b,25BECE012,Aarav Raval,aarav.raval12@ldrphackathon.edu.in,Computer Engineering,2025,2,False,71.8,6,False,5.28,51.8,2,improving,13,45.8,2,63.7,1,applied,23.8,0
+323089a2-55df-42f3-9176-f33ef59cf47c,23BECL013,Aryan Bhatt,aryan.bhatt13@ldrphackathon.edu.in,Civil Engineering,2023,1,True,34.0,7,True,3.39,36.6,7,declining,25,82.9,2,32.7,3,applied,43.6,1
+1320181b-518b-4e63-bf70-ded971c242c3,23BEME014,Pranav Chauhan,pranav.chauhan14@ldrphackathon.edu.in,Mechanical Engineering,2023,2,True,50.6,13,False,4.09,34.2,3,declining,23,94.0,1,12.9,3,delayed,48.3,1
+e5ca2adf-b153-47c6-b4a5-50aa12a21bb5,22BECL015,Kiran Singh,kiran.singh15@ldrphackathon.edu.in,Civil Engineering,2022,5,True,83.4,0,False,7.5,77.3,0,improving,2,3.1,14,0.0,0,none,6.5,0
+2cbf5230-075e-4d71-a66c-74798882792e,22BEIT016,Tanvi Kumar,tanvi.kumar16@ldrphackathon.edu.in,Information Technology,2022,1,False,91.1,1,False,8.25,88.3,0,improving,0,1.1,10,0.0,0,active,17.0,0
+48173ea8-1f7f-419e-a011-651d2d5c9509,25BECE017,Esha Shah,esha.shah17@ldrphackathon.edu.in,Computer Engineering,2025,2,True,82.3,0,False,8.02,84.6,0,stable,1,13.9,13,0.0,0,active,19.6,0
+fc03b735-1187-4640-98a6-5b86f94c2032,22BEME018,Ishaan Modi,ishaan.modi18@ldrphackathon.edu.in,Mechanical Engineering,2022,5,False,71.4,3,True,5.19,65.1,3,improving,7,27.0,5,45.7,0,applied,8.6,1
+d10d3a09-3ee8-41d8-b32f-5f69b3bd318e,24BEEC019,Bhavya Kumar,bhavya.kumar19@ldrphackathon.edu.in,Electronics & Communication,2024,2,False,95.3,1,False,7.4,95.2,0,improving,2,0.6,19,0.0,0,none,15.1,0
+1d4e063e-4073-4b7d-a316-8ebdaae5a580,22BECL020,Sakshi Gohil,sakshi.gohil20@ldrphackathon.edu.in,Civil Engineering,2022,2,True,78.0,2,False,9.54,89.2,0,improving,3,1.0,16,0.0,0,none,13.9,0
+3ec9e8b7-a9fb-4fda-a7c9-a626d0d4ae36,24BEEC021,Sneha Trivedi,sneha.trivedi21@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,44.6,10,True,4.28,28.4,4,declining,12,65.2,1,15.0,4,delayed,32.7,1
+1b69330d-0323-4e14-91b7-8ce1e95a6373,25BECL022,Harsh Doshi,harsh.doshi22@ldrphackathon.edu.in,Civil Engineering,2025,1,False,60.6,7,True,4.74,24.1,4,declining,27,80.6,0,15.9,3,applied,42.9,1
+254b5345-5ff3-4164-ab41-a93ee5998573,23BECE023,Aarav Verma,aarav.verma23@ldrphackathon.edu.in,Computer Engineering,2023,4,False,92.3,1,False,7.75,92.1,1,improving,3,10.0,16,100.0,0,none,13.0,0
+38b9a9ba-e84b-444c-be13-83f2bd3f7a1b,25BECL024,Kiran Chauhan,kiran.chauhan24@ldrphackathon.edu.in,Civil Engineering,2025,4,False,65.6,3,False,6.38,57.0,2,stable,8,35.4,7,42.9,1,active,16.6,0
+e0e42ab1-9b76-490a-af2d-84437cdd0b1f,23BECE025,Kavya Raval,kavya.raval25@ldrphackathon.edu.in,Computer Engineering,2023,3,False,44.2,12,True,3.3,31.8,3,stable,30,97.3,0,30.0,5,delayed,15.2,1
+6e53f00e-e504-4b4d-af59-cec64d87d16e,25BEME026,Deepak Modi,deepak.modi26@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,88.0,1,False,7.18,78.7,0,stable,3,10.9,20,0.0,0,active,19.7,0
+caa6ab14-4242-47a9-b9c7-1e3193b3b9d6,22BEME027,Chirag Solanki,chirag.solanki27@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,39.8,9,True,3.61,44.6,5,declining,38,71.1,0,16.5,2,delayed,24.0,1
+18aa0d07-0f09-479a-b28d-c5afac3a1d5b,22BEIT028,Manish Joshi,manish.joshi28@ldrphackathon.edu.in,Information Technology,2022,4,False,68.6,2,False,5.84,50.9,1,declining,13,41.3,7,62.3,0,active,10.9,1
+fe3e2fdc-8816-44a9-be36-4bf2afc719c7,25BEEC029,Samarth Vora,samarth.vora29@ldrphackathon.edu.in,Electronics & Communication,2025,2,True,55.2,14,True,4.71,35.8,3,declining,29,71.4,2,2.4,4,none,49.0,1
+86b56aba-7add-4e5f-96e6-2cb6dad39e32,25BEIT030,Rohan Solanki,rohan.solanki30@ldrphackathon.edu.in,Information Technology,2025,4,False,37.3,12,False,4.28,45.7,5,stable,26,71.8,2,11.3,0,none,26.2,1
+c81361bc-2e7e-4c29-81c3-c2ee6cb070ca,25BEME031,Rahul Patel,rahul.patel31@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,67.0,4,True,6.26,51.4,3,declining,7,23.0,7,48.3,0,none,20.9,0
+bb6f9a98-cdc6-40f2-8b14-5a73684bb16f,22BEME032,Chirag Singh,chirag.singh32@ldrphackathon.edu.in,Mechanical Engineering,2022,2,True,70.1,5,False,5.77,62.2,2,declining,15,35.9,4,41.3,1,none,13.2,1
+cb65e7b4-e3b0-43d8-a79d-12bb3ccf5506,23BECL033,Jiya Joshi,jiya.joshi33@ldrphackathon.edu.in,Civil Engineering,2023,3,False,93.6,2,False,7.36,75.0,0,improving,1,4.5,10,0.0,0,none,2.8,0
+cc155b90-280a-40a6-946d-f56426838524,23BEEC034,Zoya Verma,zoya.verma34@ldrphackathon.edu.in,Electronics & Communication,2023,4,False,68.2,3,False,6.69,56.0,2,stable,10,37.2,6,58.3,0,applied,12.0,0
+03589049-c11f-40c3-9bda-f98e8ae9550b,22BEEC035,Manish Verma,manish.verma35@ldrphackathon.edu.in,Electronics & Communication,2022,3,False,90.7,2,False,9.46,77.7,0,improving,3,4.6,7,0.0,0,active,19.1,0
+db91f849-817e-4bac-80ea-000f1cf1b8a9,24BECE036,Chirag Desai,chirag.desai36@ldrphackathon.edu.in,Computer Engineering,2024,2,True,44.3,13,True,3.36,39.8,3,declining,26,53.6,1,32.3,3,delayed,19.6,1
+0eedd470-4314-4945-80b3-c9265ecc6219,24BECE037,Gaurav Sharma,gaurav.sharma37@ldrphackathon.edu.in,Computer Engineering,2024,1,False,94.9,1,False,8.32,77.9,0,improving,2,7.5,21,0.0,0,none,3.4,1
+19600552-bbd0-45dc-98cb-f2c5235ebe72,24BEME038,Swati Kumar,swati.kumar38@ldrphackathon.edu.in,Mechanical Engineering,2024,1,True,95.1,2,False,7.15,89.9,0,stable,0,11.4,11,0.0,0,none,11.3,0
+09e242b6-cbc5-46e7-86c0-e58a4cbaa29c,23BEEC039,Siddharth Vyas,siddharth.vyas39@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,42.4,9,True,4.86,29.2,3,declining,21,83.1,3,28.5,2,delayed,18.5,1
+6a5c9f85-3410-40e9-bcd9-0a19070c44e4,25BEIT040,Abhishek Patel,abhishek.patel40@ldrphackathon.edu.in,Information Technology,2025,3,False,64.6,4,False,6.13,62.5,2,declining,12,24.6,4,49.7,1,applied,8.8,0
+b89922dd-9ba3-4bdb-b26f-9f10dc142d89,23BECE041,Pranav Parmar,pranav.parmar41@ldrphackathon.edu.in,Computer Engineering,2023,1,False,61.8,5,True,4.35,24.3,3,stable,21,75.4,2,14.5,5,delayed,24.7,1
+5a4423dd-e59a-41de-b987-9363ba5b21a1,23BEME042,Swati Bhatt,swati.bhatt42@ldrphackathon.edu.in,Mechanical Engineering,2023,3,True,55.2,10,True,3.44,20.1,7,declining,38,79.3,3,30.3,5,applied,34.4,1
+15bdeb4c-19ae-49e2-a19a-a72930343531,25BECL043,Varun Trivedi,varun.trivedi43@ldrphackathon.edu.in,Civil Engineering,2025,4,False,67.4,5,True,5.85,66.0,3,declining,14,47.7,7,74.1,1,applied,11.4,0
+a73c6233-8c78-4392-ba5d-7aeefb133924,22BEEC044,Utkarsh Verma,utkarsh.verma44@ldrphackathon.edu.in,Electronics & Communication,2022,3,False,86.4,2,False,7.29,90.3,0,improving,3,9.7,16,0.0,0,none,19.2,0
+c675e244-a219-4f51-8b7d-e9c5299b2d78,22BEME045,Vivek Sharma,vivek.sharma45@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,93.3,1,False,9.08,88.3,0,improving,1,10.4,6,0.0,0,active,7.8,0
+decf76bb-f2ce-4336-b000-e9250292f84b,24BEEC046,Tanvi Mehta,tanvi.mehta46@ldrphackathon.edu.in,Electronics & Communication,2024,2,False,94.2,0,False,8.68,79.9,0,stable,3,13.7,10,0.0,0,active,10.3,0
+340d2237-a706-430d-8ece-c1d9342b2fe8,22BEEC047,Varun Singh,varun.singh47@ldrphackathon.edu.in,Electronics & Communication,2022,3,False,66.8,6,True,6.24,55.5,2,declining,10,49.9,2,40.7,1,none,16.0,0
+2dbbdd49-1fe8-4fc8-84fd-66c25fd94d4e,25BEIT048,Nikhil Patel,nikhil.patel48@ldrphackathon.edu.in,Information Technology,2025,3,False,79.0,2,False,9.27,93.5,0,stable,1,9.1,17,0.0,0,active,13.5,0
+57ac04a6-24a1-4528-867e-c1780fe39c41,22BECE049,Ananya Singh,ananya.singh49@ldrphackathon.edu.in,Computer Engineering,2022,4,True,63.8,4,True,5.32,48.0,2,stable,9,38.6,4,67.4,1,active,34.1,1
+2655fd32-4a9f-4e9b-8a45-db6cade782aa,22BEEC050,Varun Sharma,varun.sharma50@ldrphackathon.edu.in,Electronics & Communication,2022,1,True,92.8,1,False,9.19,79.5,0,stable,0,4.0,9,0.0,0,none,8.6,0
+afde1842-cd94-4d24-a87c-d6976dd528f8,25BEEC051,Rohan Verma,rohan.verma51@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,97.3,1,False,7.68,71.6,0,stable,2,9.7,9,0.0,0,active,2.8,1
+c2302cb7-4a9d-4695-b560-887c3e65efcf,22BEME052,Dev Gupta,dev.gupta52@ldrphackathon.edu.in,Mechanical Engineering,2022,4,True,71.4,6,True,6.31,65.4,3,stable,11,41.5,4,31.5,1,applied,20.0,0
+ce8eb8bd-a098-43d8-bb16-848c46e0b821,22BEEC053,Rohan Parmar,rohan.parmar53@ldrphackathon.edu.in,Electronics & Communication,2022,5,False,40.3,5,False,3.02,25.9,6,declining,12,52.5,2,8.5,0,applied,23.2,1
+0553a68b-27c0-466c-8ba8-a70878412e45,23BECL054,Siddharth Joshi,siddharth.joshi54@ldrphackathon.edu.in,Civil Engineering,2023,4,False,94.2,2,False,9.33,73.8,1,improving,2,12.0,9,100.0,0,active,4.4,0
+8514dc50-34d2-4b33-ac2b-7056f280593c,24BECE055,Aditi Desai,aditi.desai55@ldrphackathon.edu.in,Computer Engineering,2024,2,True,88.8,2,False,8.27,79.4,1,improving,3,7.6,7,100.0,0,none,10.2,0
+c8571805-a911-4a4c-a02e-a2d57355f0fb,25BEIT056,Samarth Vyas,samarth.vyas56@ldrphackathon.edu.in,Information Technology,2025,3,False,79.5,0,False,7.49,73.3,0,stable,2,5.7,22,0.0,0,none,10.2,0
+25f0a525-d060-4828-8df9-d571b6800bab,22BEIT057,Kiran Modi,kiran.modi57@ldrphackathon.edu.in,Information Technology,2022,4,False,86.5,1,False,9.0,78.1,0,improving,2,5.6,10,0.0,0,none,3.2,0
+9331f468-a72a-4394-b14c-2f2ced46754d,25BEIT058,Dev Modi,dev.modi58@ldrphackathon.edu.in,Information Technology,2025,3,False,90.0,2,False,8.84,80.7,0,stable,3,13.0,7,0.0,0,none,12.8,0
+aea88fe6-1a6c-424a-a7f3-8b7c1cc331ab,23BECL059,Gaurav Doshi,gaurav.doshi59@ldrphackathon.edu.in,Civil Engineering,2023,3,False,69.8,2,False,5.41,54.9,3,stable,13,41.5,7,55.1,1,applied,12.9,0
+9ee48681-f2ed-48f8-88b8-9ccd499aab04,24BEEC060,Rhea Patel,rhea.patel60@ldrphackathon.edu.in,Electronics & Communication,2024,2,True,86.2,0,False,9.63,72.4,0,improving,3,6.3,16,0.0,0,active,8.7,0
+4e8e693a-02db-4da6-8cf1-f7faff0d1bf9,22BECL061,Aryan Mehta,aryan.mehta61@ldrphackathon.edu.in,Civil Engineering,2022,2,True,83.6,2,False,8.68,80.8,0,improving,0,5.2,9,0.0,0,none,14.2,0
+10da9978-66cf-4a35-b7fe-e863f76cfdce,24BECL062,Ananya Gupta,ananya.gupta62@ldrphackathon.edu.in,Civil Engineering,2024,2,True,41.0,7,False,3.49,23.4,5,declining,25,58.8,3,18.6,3,applied,37.3,1
+cc3bb380-bca7-46fc-94b2-30e00eeb5a44,22BEEC063,Samarth Modi,samarth.modi63@ldrphackathon.edu.in,Electronics & Communication,2022,1,True,63.1,4,False,5.73,59.7,3,declining,10,20.7,4,37.7,2,none,32.8,1
+11690295-ec4c-4958-87bb-666c0a7201ec,23BEIT064,Tanvi Gohil,tanvi.gohil64@ldrphackathon.edu.in,Information Technology,2023,3,True,93.3,0,False,7.54,83.3,0,improving,1,13.6,17,0.0,0,none,15.1,0
+49e1633d-41eb-4f8b-9fcb-46e3528b4425,23BECE065,Dev Mehta,dev.mehta65@ldrphackathon.edu.in,Computer Engineering,2023,2,True,93.6,2,False,9.57,86.3,1,improving,3,10.2,16,100.0,0,none,4.7,0
+ddb514ed-654a-4afd-9d12-dce02fd31842,24BEME066,Nikhil Gohil,nikhil.gohil66@ldrphackathon.edu.in,Mechanical Engineering,2024,1,True,68.3,2,True,5.14,64.9,2,improving,13,40.8,5,50.8,1,active,32.5,0
+b33454fe-5c01-44f5-a87a-1199ebec75b8,24BECE067,Swati Pandya,swati.pandya67@ldrphackathon.edu.in,Computer Engineering,2024,3,False,73.4,4,False,5.91,49.0,1,declining,11,54.7,6,53.5,0,active,18.1,1
+39bda59e-f2cb-4f33-98d1-0eed89e26b2c,24BEME068,Swati Shah,swati.shah68@ldrphackathon.edu.in,Mechanical Engineering,2024,4,False,34.8,14,True,4.54,38.4,5,stable,39,57.5,0,20.4,0,delayed,27.4,1
+74066d60-6b62-47e0-832f-5237e8d2f5c9,23BEME069,Swati Vora,swati.vora69@ldrphackathon.edu.in,Mechanical Engineering,2023,5,False,73.1,3,False,6.79,66.0,3,declining,14,34.8,4,30.8,1,applied,33.7,0
+f88ff50a-54ad-4b79-b57a-504f4055f24a,23BEME070,Kavya Mehta,kavya.mehta70@ldrphackathon.edu.in,Mechanical Engineering,2023,2,False,80.1,2,False,9.4,71.0,0,improving,1,9.0,10,0.0,0,active,5.3,0
+4110d460-bacc-45fa-b946-7d51a2165190,23BECL071,Utkarsh Shah,utkarsh.shah71@ldrphackathon.edu.in,Civil Engineering,2023,3,False,68.2,4,False,5.42,50.5,2,improving,11,51.6,3,46.6,1,active,28.8,0
+a2b34a03-d565-4524-ac5a-41aa47409072,25BECL072,Harsh Joshi,harsh.joshi72@ldrphackathon.edu.in,Civil Engineering,2025,4,True,71.0,4,False,6.28,56.9,1,declining,5,46.7,4,50.2,0,active,10.5,0
+bd1d753c-3a4b-4263-8cdb-6d8c2c83c4cb,24BEME073,Aditi Vyas,aditi.vyas73@ldrphackathon.edu.in,Mechanical Engineering,2024,1,False,75.9,4,True,6.68,64.3,2,stable,6,24.8,4,71.3,2,none,30.4,0
+a3459cea-6d63-43a4-8428-c84008360e9a,25BEME074,Vivek Patel,vivek.patel74@ldrphackathon.edu.in,Mechanical Engineering,2025,5,True,64.1,6,False,6.4,50.5,1,declining,7,34.7,6,50.6,0,active,24.1,1
+cc53a401-72bc-4ab2-9ae7-29908d0dc21c,23BECL075,Gaurav Singh,gaurav.singh75@ldrphackathon.edu.in,Civil Engineering,2023,3,False,67.8,2,False,5.12,57.1,2,stable,12,39.4,5,69.3,0,none,18.4,0
+56368145-2261-469f-8971-2feb014a2733,24BEIT076,Bhavya Panchal,bhavya.panchal76@ldrphackathon.edu.in,Information Technology,2024,2,True,93.1,1,False,8.02,78.8,0,stable,3,14.7,21,0.0,0,active,16.6,0
+40ba2e07-4279-43ae-9c0e-57da9c9dc643,22BEME077,Pooja Joshi,pooja.joshi77@ldrphackathon.edu.in,Mechanical Engineering,2022,1,True,84.5,1,False,9.67,84.1,0,improving,1,4.3,7,0.0,0,none,6.9,0
+7519ffed-f30e-46cd-a350-5ae3b23a644a,25BEME078,Utkarsh Raval,utkarsh.raval78@ldrphackathon.edu.in,Mechanical Engineering,2025,2,True,69.0,6,True,6.31,46.8,1,stable,6,39.1,4,34.6,2,none,16.0,0
+f0ce951a-2379-474e-8e95-3557127b42fe,23BEME079,Utkarsh Panchal,utkarsh.panchal79@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,90.6,1,False,9.65,94.6,0,improving,3,5.4,11,0.0,0,active,4.6,0
+033d3e2c-77f6-40e0-99d1-8bfa6037c65b,22BEME080,Esha Sharma,esha.sharma80@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,75.3,2,False,5.81,53.5,3,stable,5,40.1,6,46.5,2,none,15.5,0
+80ed440d-3c0a-4550-9f38-cd0451998a06,23BEIT081,Zoya Bhatt,zoya.bhatt81@ldrphackathon.edu.in,Information Technology,2023,2,True,65.6,5,True,5.51,66.1,3,stable,5,24.8,2,50.3,2,applied,29.9,0
+ec47c723-6187-4ba2-88c5-88da3f0dbd79,24BEEC082,Bhavya Parmar,bhavya.parmar82@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,92.6,2,False,9.16,83.2,0,improving,1,11.9,13,0.0,0,none,2.5,0
+c8414c38-00a2-45e6-819c-9e4ffc751d84,25BEEC083,Kiran Mehta,kiran.mehta83@ldrphackathon.edu.in,Electronics & Communication,2025,3,True,76.0,5,False,6.48,46.7,2,improving,14,22.6,5,60.6,1,applied,31.7,0
+9d24ce9d-c54e-4716-aa7b-c128dc086cbd,23BECL084,Esha Vyas,esha.vyas84@ldrphackathon.edu.in,Civil Engineering,2023,3,False,88.6,1,False,7.94,88.4,0,improving,2,12.7,14,0.0,0,active,13.4,0
+1ac01c32-b1e7-4df2-8356-8e7df47bba46,24BECE085,Vivek Parmar,vivek.parmar85@ldrphackathon.edu.in,Computer Engineering,2024,1,True,89.9,0,False,8.97,85.7,0,stable,0,12.4,6,0.0,0,active,2.8,0
+17cca67b-2e2f-496f-935c-214b724ef1a7,24BECL086,Kabir Gohil,kabir.gohil86@ldrphackathon.edu.in,Civil Engineering,2024,3,False,70.8,4,False,5.87,63.5,2,stable,8,35.9,7,32.7,1,active,21.1,1
+c6f9d686-0e14-4609-97fe-b046d13b3246,23BECL087,Priya Vora,priya.vora87@ldrphackathon.edu.in,Civil Engineering,2023,2,False,80.7,1,False,7.38,76.3,0,improving,3,3.7,9,0.0,0,active,7.2,0
+c29a6a34-c183-4009-b992-d999400a5b1e,25BECL088,Manish Desai,manish.desai88@ldrphackathon.edu.in,Civil Engineering,2025,4,False,81.9,0,False,8.44,83.0,0,improving,0,1.4,18,0.0,0,none,19.4,0
+1b1d68bd-4a36-4b59-98e9-99c54a7aa654,22BEEC089,Aryan Singh,aryan.singh89@ldrphackathon.edu.in,Electronics & Communication,2022,3,False,87.6,2,False,7.38,73.5,1,improving,2,11.5,17,100.0,0,active,9.2,0
+c7da53d2-f490-495e-a2f0-06ec0792b173,24BECE090,Kiran Singh,kiran.singh90@ldrphackathon.edu.in,Computer Engineering,2024,1,False,83.7,2,False,7.41,95.4,0,improving,2,8.4,17,0.0,0,active,5.6,0
+8ecb8faa-d6a2-4eed-befc-1c1792cb16c8,22BECL091,Ananya Shah,ananya.shah91@ldrphackathon.edu.in,Civil Engineering,2022,1,False,88.6,0,False,8.44,78.5,0,stable,1,5.9,15,0.0,0,none,11.1,0
+fb159dc0-24d2-43a3-bafc-e57e08dab8cf,24BEME092,Yash Patel,yash.patel92@ldrphackathon.edu.in,Mechanical Engineering,2024,2,True,90.0,2,False,8.74,85.5,0,improving,1,10.8,21,0.0,0,active,11.4,0
+7199fd93-cb0f-4a90-beff-8ef94569bb82,23BEME093,Manish Shah,manish.shah93@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,45.2,10,True,3.78,41.7,4,stable,39,92.4,0,24.7,3,applied,28.0,1
+a2394264-47f0-4b20-a229-5aa52d9ed5c4,25BECL094,Priya Desai,priya.desai94@ldrphackathon.edu.in,Civil Engineering,2025,3,False,91.9,2,False,9.19,76.9,0,improving,1,4.2,15,0.0,0,active,18.9,0
+69cac769-1653-4227-a2c8-134d7970a34c,23BEEC095,Zoya Trivedi,zoya.trivedi95@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,92.8,1,False,8.86,79.9,0,declining,2,14.3,10,0.0,0,none,2.8,0
+97ca5a97-dd3b-4499-880d-ab9cc1cf4e92,24BEIT096,Utkarsh Solanki,utkarsh.solanki96@ldrphackathon.edu.in,Information Technology,2024,2,False,73.6,4,False,5.49,47.5,3,stable,7,28.5,7,70.7,1,none,14.3,1
+3123f116-e27f-4745-92c0-e5db581e9484,25BEEC097,Dev Doshi,dev.doshi97@ldrphackathon.edu.in,Electronics & Communication,2025,4,True,97.0,1,False,9.39,82.4,0,stable,2,4.8,7,0.0,0,active,13.7,0
+d4b129d0-1124-4dd4-a459-b6ef7f2837fb,23BEIT098,Sneha Desai,sneha.desai98@ldrphackathon.edu.in,Information Technology,2023,5,True,94.2,0,False,9.6,94.1,0,stable,0,4.5,9,0.0,0,none,7.1,0
+c87fefde-bfd3-4f0d-a41c-b545bd3db901,25BECL099,Esha Bhatt,esha.bhatt99@ldrphackathon.edu.in,Civil Engineering,2025,3,False,36.9,11,True,2.83,29.4,4,declining,33,87.9,1,21.4,5,delayed,35.6,1
+f083583c-a6b9-4327-a450-5c0447055425,23BEIT100,Esha Pandya,esha.pandya100@ldrphackathon.edu.in,Information Technology,2023,2,True,43.5,11,False,3.52,40.2,5,declining,32,68.0,1,2.2,2,delayed,27.3,1
+37c4266b-1188-45c8-abc0-ade7d9d07a01,24BECL101,Diya Solanki,diya.solanki101@ldrphackathon.edu.in,Civil Engineering,2024,5,False,82.5,0,False,8.28,95.7,0,improving,3,11.4,12,0.0,0,active,14.2,0
+95aa8768-d1e6-4c4b-aac7-d23b9acd8228,25BEIT102,Aishwarya Vora,aishwarya.vora102@ldrphackathon.edu.in,Information Technology,2025,2,True,48.4,12,True,3.16,29.2,7,declining,15,84.0,3,3.2,5,none,33.1,1
+e4abba42-7311-4e74-8191-7b8691d7818a,22BEME103,Kiran Chauhan,kiran.chauhan103@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,39.6,4,False,2.98,31.9,7,declining,29,99.7,0,34.5,5,none,26.5,1
+c90e768f-0009-4e2b-923c-6d417391a3e0,25BECE104,Rohan Raval,rohan.raval104@ldrphackathon.edu.in,Computer Engineering,2025,3,False,63.1,6,True,5.21,67.8,2,declining,6,45.5,3,67.6,0,active,20.5,0
+f60bf5b7-521d-4dd1-a51a-4ac5535f5bdc,25BEME105,Kavya Gupta,kavya.gupta105@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,58.3,5,True,4.28,46.2,6,stable,19,60.3,0,20.8,5,applied,41.9,0
+984836f1-4a71-4181-abde-486ccbfd1b2b,22BECE106,Samarth Chauhan,samarth.chauhan106@ldrphackathon.edu.in,Computer Engineering,2022,2,True,93.9,0,False,7.85,91.2,0,stable,2,8.7,16,0.0,0,active,7.4,0
+a6075d52-ac39-4dbe-89d4-9ecbdc48c619,23BECL107,Sneha Singh,sneha.singh107@ldrphackathon.edu.in,Civil Engineering,2023,2,True,86.8,1,False,8.0,86.7,1,improving,2,10.4,19,100.0,0,active,7.4,0
+1523ef7b-0996-4c0a-bfb0-64a248d90dd4,25BECL108,Manish Gupta,manish.gupta108@ldrphackathon.edu.in,Civil Engineering,2025,2,True,96.8,2,False,8.18,83.8,0,improving,2,3.1,8,0.0,0,none,17.2,0
+a7c1b923-4212-4879-91a5-ffd25d9e69eb,22BECE109,Nikhil Raval,nikhil.raval109@ldrphackathon.edu.in,Computer Engineering,2022,3,False,81.9,2,False,8.55,82.5,0,stable,2,4.5,6,0.0,0,active,18.9,0
+9a3c79f3-7f51-4b25-8129-358fa6ff31a0,25BEIT110,Manish Vora,manish.vora110@ldrphackathon.edu.in,Information Technology,2025,3,False,89.3,1,False,8.49,79.3,0,improving,3,7.0,21,0.0,0,none,18.5,0
+ec0c97a8-1eb1-42fd-8701-ac3cc5e3a292,22BEME111,Meera Gupta,meera.gupta111@ldrphackathon.edu.in,Mechanical Engineering,2022,3,True,90.0,2,False,7.5,78.6,0,improving,1,7.5,16,0.0,0,none,15.7,0
+c1e85315-e898-4800-bffb-43996c1aedc1,25BEME112,Harsh Modi,harsh.modi112@ldrphackathon.edu.in,Mechanical Engineering,2025,4,False,88.0,2,False,9.59,83.6,0,stable,0,14.2,7,0.0,0,active,9.4,0
+778db6a2-ae34-463d-bd9d-aee49c19f43e,22BECE113,Gaurav Patel,gaurav.patel113@ldrphackathon.edu.in,Computer Engineering,2022,2,False,70.6,6,False,5.88,45.2,3,stable,4,20.6,7,42.4,2,applied,21.6,0
+2ce45595-c445-43b6-be70-ac843e12bf0b,23BEME114,Dev Verma,dev.verma114@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,83.2,1,False,8.13,79.7,0,improving,1,14.9,13,0.0,0,none,14.3,0
+3ea6686c-7bad-4697-9140-0ca13f173aee,22BEIT115,Samarth Raval,samarth.raval115@ldrphackathon.edu.in,Information Technology,2022,2,False,32.3,6,True,4.35,29.3,6,improving,15,94.7,0,8.0,5,delayed,16.9,1
+fb4c7eb7-0723-4969-ba61-77af8af0f8c8,22BEEC116,Ishaan Trivedi,ishaan.trivedi116@ldrphackathon.edu.in,Electronics & Communication,2022,1,True,93.4,2,False,9.52,77.8,0,improving,3,10.2,16,0.0,0,none,15.6,0
+8f2d8e6b-4bf3-4f9b-aad8-5db9f460d76f,24BEIT117,Aryan Verma,aryan.verma117@ldrphackathon.edu.in,Information Technology,2024,3,False,72.8,6,True,5.05,51.3,2,improving,11,28.0,6,72.4,1,applied,26.4,0
+f9c3eef7-bb7f-466e-ae30-a664808fde10,24BEIT118,Manish Vora,manish.vora118@ldrphackathon.edu.in,Information Technology,2024,1,False,53.4,14,True,3.56,23.0,6,declining,21,72.2,2,3.6,2,none,32.2,1
+9bf62746-6dac-4782-a469-7908caead313,25BECL119,Dev Patel,dev.patel119@ldrphackathon.edu.in,Civil Engineering,2025,1,True,94.1,1,False,8.18,90.3,1,stable,1,8.6,11,100.0,0,none,5.1,0
+86ddd794-768a-45a6-851d-0e7e10c22ce5,25BEEC120,Gaurav Sharma,gaurav.sharma120@ldrphackathon.edu.in,Electronics & Communication,2025,2,False,68.8,2,True,6.3,56.4,1,stable,11,23.7,4,30.3,2,active,30.7,0
+cb5e07e7-b19c-4d03-95d5-311f0d504a54,25BEEC121,Rahul Vyas,rahul.vyas121@ldrphackathon.edu.in,Electronics & Communication,2025,4,False,80.8,1,False,8.91,82.5,0,improving,3,14.5,15,0.0,0,none,19.4,0
+f9c47198-d4c7-4a78-90d3-0a48c5ae42d6,25BEEC122,Nikhil Raval,nikhil.raval122@ldrphackathon.edu.in,Electronics & Communication,2025,2,True,89.2,2,False,7.17,88.9,0,stable,1,6.6,15,0.0,0,active,16.7,0
+35fc6583-4b22-4b35-afd7-93d2883a534a,25BEME123,Esha Solanki,esha.solanki123@ldrphackathon.edu.in,Mechanical Engineering,2025,2,False,92.7,1,False,9.68,82.5,1,improving,3,8.2,17,100.0,0,active,4.0,0
+a1e7a2ca-6ff3-43e2-bb16-30b8a822de4f,23BEEC124,Vivek Shah,vivek.shah124@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,97.8,1,False,8.22,70.3,0,improving,1,6.7,18,0.0,0,none,15.9,0
+391b3c57-8fd9-46c7-9b62-ee419b136be3,23BECL125,Rhea Patel,rhea.patel125@ldrphackathon.edu.in,Civil Engineering,2023,3,False,79.8,2,False,7.91,81.8,0,improving,3,5.2,9,0.0,0,none,15.0,0
+766c02fd-8859-4603-af31-5055a6d42c43,24BEIT126,Ananya Vora,ananya.vora126@ldrphackathon.edu.in,Information Technology,2024,1,False,91.9,0,False,9.03,83.4,0,improving,2,8.4,20,0.0,0,active,16.4,0
+f714ca7e-df88-4d38-8383-0472a859ced0,25BECE127,Samarth Patel,samarth.patel127@ldrphackathon.edu.in,Computer Engineering,2025,3,False,68.0,2,False,5.5,61.2,1,stable,13,23.6,6,38.4,1,applied,20.4,1
+232c12fa-34c5-4def-89d0-62ab8b249556,24BEME128,Swati Raval,swati.raval128@ldrphackathon.edu.in,Mechanical Engineering,2024,3,False,73.8,6,True,6.27,51.8,3,stable,5,43.5,4,35.3,1,applied,12.9,0
+e1aeaee6-9245-49fc-adfe-4525608e94ca,25BECL129,Sneha Zala,sneha.zala129@ldrphackathon.edu.in,Civil Engineering,2025,1,False,68.8,6,False,6.68,49.0,3,declining,8,24.9,4,67.9,1,active,33.7,0
+b619a6da-bae9-4dac-8566-ee7ee8cf9a3d,25BECE130,Kiran Bhatt,kiran.bhatt130@ldrphackathon.edu.in,Computer Engineering,2025,3,False,71.9,5,False,6.02,63.3,1,declining,4,29.6,6,43.0,1,none,28.0,0
+2381ed47-36a2-407b-8710-87ec54d25f4d,22BECL131,Meera Verma,meera.verma131@ldrphackathon.edu.in,Civil Engineering,2022,2,False,93.5,2,False,7.67,81.1,0,stable,1,4.5,7,0.0,0,none,6.7,0
+806bd7ea-f371-411d-80b0-5b9904b19cf6,25BEIT132,Diya Gupta,diya.gupta132@ldrphackathon.edu.in,Information Technology,2025,2,False,90.5,1,False,7.46,75.4,0,improving,0,8.6,14,0.0,0,active,7.8,0
+41401048-e847-4507-af96-bd045708f279,24BEEC133,Abhishek Doshi,abhishek.doshi133@ldrphackathon.edu.in,Electronics & Communication,2024,4,True,86.4,0,False,9.35,73.3,0,stable,1,2.2,16,0.0,0,active,15.7,0
+fa202983-3c89-48cd-9cb9-91a29bfab662,23BEME134,Meera Solanki,meera.solanki134@ldrphackathon.edu.in,Mechanical Engineering,2023,2,False,63.1,2,True,5.5,66.5,3,declining,11,31.5,2,69.1,1,none,34.2,0
+f62fe431-a7a3-46cd-903d-f5451df7339b,22BEEC135,Deepak Raval,deepak.raval135@ldrphackathon.edu.in,Electronics & Communication,2022,2,False,88.1,1,False,7.98,85.0,0,improving,3,11.8,7,0.0,0,active,3.8,0
+07c0db97-5192-4f81-94cd-d72554670ed7,22BEME136,Diya Desai,diya.desai136@ldrphackathon.edu.in,Mechanical Engineering,2022,3,True,82.1,2,False,9.39,77.8,0,stable,2,1.4,17,0.0,0,none,3.5,0
+b586a332-d9be-4f2a-a812-146f9b474fef,22BECE137,Samarth Solanki,samarth.solanki137@ldrphackathon.edu.in,Computer Engineering,2022,2,True,63.3,2,True,5.14,58.7,2,stable,11,20.3,7,45.5,1,active,26.7,0
+d3d79943-e7f6-4c20-99a9-a862308269a8,25BECE138,Chirag Modi,chirag.modi138@ldrphackathon.edu.in,Computer Engineering,2025,4,True,66.2,5,False,6.15,60.6,1,declining,13,20.3,7,37.4,1,none,13.8,0
+bcd343a8-4b99-4b89-a116-7c18b8d2d698,25BEME139,Kabir Sharma,kabir.sharma139@ldrphackathon.edu.in,Mechanical Engineering,2025,4,True,53.9,9,False,4.7,26.9,5,declining,19,77.7,2,27.3,2,none,48.9,1
+0818079f-09db-4059-9a16-d7634ccd1fea,23BEEC140,Aishwarya Zala,aishwarya.zala140@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,62.8,3,False,5.43,59.7,1,declining,4,54.5,4,35.9,1,active,22.8,1
+fd69c757-18c3-4ce1-b243-6f355590f2db,22BEME141,Aditi Gohil,aditi.gohil141@ldrphackathon.edu.in,Mechanical Engineering,2022,1,False,74.9,5,False,6.28,62.6,3,stable,10,22.9,6,54.2,1,active,10.3,1
+551964fb-b6f9-48cf-be75-24c906d9f519,23BECE142,Deepak Trivedi,deepak.trivedi142@ldrphackathon.edu.in,Computer Engineering,2023,2,True,68.1,3,True,6.66,47.7,1,stable,4,30.8,7,59.6,1,applied,8.3,1
+d47db77a-c58c-4df8-9774-c4746c18c4dd,23BEIT143,Zoya Panchal,zoya.panchal143@ldrphackathon.edu.in,Information Technology,2023,3,False,81.4,0,False,9.37,89.1,0,improving,0,5.0,19,0.0,0,none,11.4,0
+531f3e78-b1f7-4d49-9d4a-a07c6dce314b,22BECL144,Zoya Chauhan,zoya.chauhan144@ldrphackathon.edu.in,Civil Engineering,2022,3,True,81.4,0,False,7.37,84.9,0,stable,1,11.1,6,0.0,0,active,17.5,1
+840cdd4f-c9b8-455c-96c5-91db6a723b2c,25BEIT145,Rohan Raval,rohan.raval145@ldrphackathon.edu.in,Information Technology,2025,5,False,78.7,2,False,8.19,78.4,0,improving,2,4.1,8,0.0,0,none,4.1,0
+fa57d353-6c4b-42ac-b3a9-aa9473729fac,23BEIT146,Kavya Bhatt,kavya.bhatt146@ldrphackathon.edu.in,Information Technology,2023,5,False,46.0,8,False,3.59,35.5,5,declining,18,64.6,2,25.9,0,delayed,29.7,0
+68c96e3f-d37a-4f32-abf5-3e2efbf13a11,23BECE147,Gaurav Patel,gaurav.patel147@ldrphackathon.edu.in,Computer Engineering,2023,5,True,91.0,2,False,9.57,70.0,0,stable,2,1.6,22,0.0,0,active,9.6,0
+1a9e70aa-eb34-4a6f-8b4e-7698458e1653,24BECE148,Chirag Shah,chirag.shah148@ldrphackathon.edu.in,Computer Engineering,2024,5,False,92.4,1,False,9.04,85.1,0,improving,3,1.1,7,0.0,0,none,13.9,0
+5b91e2a8-649d-4d0d-8140-3a38c363dd30,24BEEC149,Priya Raval,priya.raval149@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,65.8,2,False,6.4,58.4,1,declining,6,35.7,4,48.3,1,applied,20.2,0
+41470f54-973b-4df2-97f0-de3815297e3c,22BEIT150,Harsh Doshi,harsh.doshi150@ldrphackathon.edu.in,Information Technology,2022,2,True,74.0,3,True,6.74,54.1,1,declining,8,29.1,3,31.4,2,active,23.0,0
+d041da79-337c-4820-94ca-dbdb1cf3b96c,25BEIT151,Dev Mehta,dev.mehta151@ldrphackathon.edu.in,Information Technology,2025,1,True,98.1,0,False,8.14,87.8,0,stable,0,8.7,14,0.0,0,active,2.4,0
+feeff9b8-d728-4fce-b4bf-86944205dd11,23BEME152,Chirag Trivedi,chirag.trivedi152@ldrphackathon.edu.in,Mechanical Engineering,2023,1,False,59.7,10,False,3.99,30.7,6,declining,23,60.7,1,9.6,5,none,16.4,1
+c72c186e-3cc5-4755-96a2-0b59d06da066,24BECE153,Zoya Vyas,zoya.vyas153@ldrphackathon.edu.in,Computer Engineering,2024,4,False,43.5,10,True,3.4,47.8,7,declining,12,99.5,2,16.8,1,delayed,51.5,1
+bda61a29-b222-432b-9038-757e949cb2dc,24BEME154,Ishaan Patel,ishaan.patel154@ldrphackathon.edu.in,Mechanical Engineering,2024,2,True,56.3,8,True,4.07,41.5,6,improving,17,55.0,1,9.3,2,none,38.0,0
+32a73e62-cb2a-4769-ac15-a69124762e02,24BEME155,Ishaan Desai,ishaan.desai155@ldrphackathon.edu.in,Mechanical Engineering,2024,2,False,92.3,2,False,8.92,94.6,1,improving,1,12.6,21,100.0,0,none,5.2,1
+4f9a34fc-7ae5-49bd-b34a-403a379475e5,23BEIT156,Swati Gupta,swati.gupta156@ldrphackathon.edu.in,Information Technology,2023,1,False,59.5,7,False,4.52,45.7,5,stable,22,53.0,1,20.5,3,none,48.9,0
+e867d9ad-e937-4024-8683-41b57c6977d8,24BEIT157,Samarth Gohil,samarth.gohil157@ldrphackathon.edu.in,Information Technology,2024,1,False,75.7,5,False,6.17,49.0,2,improving,15,51.1,6,65.4,1,none,23.9,1
+80b18c0d-e2c5-453f-b447-29e53d4112fd,24BEEC158,Esha Desai,esha.desai158@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,86.0,2,False,8.67,93.9,1,declining,1,9.6,9,100.0,0,none,4.5,0
+9ac9be36-a0e8-4313-a395-6dd39685e7f4,24BECE159,Priya Desai,priya.desai159@ldrphackathon.edu.in,Computer Engineering,2024,3,False,91.7,2,False,8.26,76.9,0,improving,0,5.3,9,0.0,0,active,2.9,0
+d1de6354-9dc5-4f7f-8edc-9ca7d4c1b1e7,23BEME160,Sneha Pandya,sneha.pandya160@ldrphackathon.edu.in,Mechanical Engineering,2023,4,False,73.6,6,False,5.41,55.4,3,stable,4,30.3,4,41.8,0,applied,17.2,0
+b4b534c7-5188-4dfa-97eb-385204c02496,22BECE161,Kiran Sharma,kiran.sharma161@ldrphackathon.edu.in,Computer Engineering,2022,2,False,86.8,2,False,9.41,74.1,0,improving,1,14.6,19,0.0,0,none,13.9,0
+35d0a77a-57b8-47f0-ada3-70313e2c4153,22BEIT162,Samarth Gohil,samarth.gohil162@ldrphackathon.edu.in,Information Technology,2022,3,False,32.1,5,True,3.95,22.7,7,declining,32,64.6,0,16.6,2,delayed,46.4,1
+de7ffb8a-27b6-4abe-848e-e0056b7a3f82,22BEEC163,Deepak Raval,deepak.raval163@ldrphackathon.edu.in,Electronics & Communication,2022,2,False,68.2,4,True,5.41,51.2,2,declining,15,43.4,2,60.1,2,none,14.1,1
+f9367971-7c73-4284-a4b6-ce791fd8d8a4,25BEME164,Deepak Doshi,deepak.doshi164@ldrphackathon.edu.in,Mechanical Engineering,2025,4,False,87.8,0,False,9.32,70.9,0,improving,1,1.8,20,0.0,0,active,19.1,0
+6f3d2b58-4491-4afe-bead-95b3ef70d681,23BECE165,Esha Shah,esha.shah165@ldrphackathon.edu.in,Computer Engineering,2023,3,False,76.0,3,False,5.58,61.7,2,stable,5,33.6,5,54.8,1,none,20.4,0
+a248924b-f55f-49f7-b285-959a6334c1fd,25BECL166,Diya Vyas,diya.vyas166@ldrphackathon.edu.in,Civil Engineering,2025,1,True,89.5,0,False,9.36,92.9,0,stable,2,5.7,21,0.0,0,none,2.7,0
+9dc4d141-82ed-41a2-b671-b05cc2bea1fe,25BECE167,Ananya Raval,ananya.raval167@ldrphackathon.edu.in,Computer Engineering,2025,4,False,72.4,4,False,5.61,63.3,1,declining,11,50.0,7,34.4,0,applied,16.1,0
+ee3dcd91-74a7-4f90-90eb-a2b601894b15,24BEEC168,Sneha Zala,sneha.zala168@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,73.5,5,False,6.48,56.9,2,declining,8,44.8,5,36.1,0,applied,13.2,0
+5279248e-a1bf-479e-8581-1620f88b221d,23BEIT169,Ananya Chauhan,ananya.chauhan169@ldrphackathon.edu.in,Information Technology,2023,1,False,83.6,1,False,8.75,73.2,0,improving,2,7.3,20,0.0,0,active,19.3,0
+f873dca1-9966-41b2-bf59-d57156cbe5bc,24BECL170,Rhea Desai,rhea.desai170@ldrphackathon.edu.in,Civil Engineering,2024,4,False,79.9,0,False,7.52,84.9,0,declining,1,9.7,12,0.0,0,none,13.7,0
+6b0fa8eb-7e6e-435a-95fc-b934398630d3,25BEIT171,Esha Solanki,esha.solanki171@ldrphackathon.edu.in,Information Technology,2025,2,True,70.5,4,False,6.16,54.7,3,declining,9,36.1,3,51.0,2,none,10.8,0
+60ca0834-2084-4160-8167-7982350d0bd4,24BEEC172,Pranav Doshi,pranav.doshi172@ldrphackathon.edu.in,Electronics & Communication,2024,1,True,65.9,4,False,6.18,66.9,2,stable,7,25.2,3,70.5,2,none,16.6,1
+7c1e39d7-7178-4fd4-a818-710fc8745d27,25BEIT173,Pooja Kumar,pooja.kumar173@ldrphackathon.edu.in,Information Technology,2025,5,False,90.0,2,False,7.99,88.5,0,stable,3,13.6,17,0.0,0,none,17.2,0
+5ec46c94-6fe7-47bf-8cbe-91a8bdf94e7c,23BECL174,Pooja Verma,pooja.verma174@ldrphackathon.edu.in,Civil Engineering,2023,3,False,89.5,0,False,9.44,87.0,0,improving,1,11.2,15,0.0,0,none,16.2,0
+3cfd821b-a114-4d2e-94bd-bc40a6af821e,24BEEC175,Varun Verma,varun.verma175@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,97.4,0,False,7.61,73.1,0,stable,2,6.2,10,0.0,0,active,19.9,0
+5e425ca5-41c5-49e7-a925-b201a94f06da,25BECL176,Gaurav Trivedi,gaurav.trivedi176@ldrphackathon.edu.in,Civil Engineering,2025,4,False,42.0,6,True,2.81,27.7,3,stable,17,78.8,1,17.1,0,none,39.6,1
+e1fd7f63-36a3-400b-ba81-381e779e4365,25BEME177,Yash Raval,yash.raval177@ldrphackathon.edu.in,Mechanical Engineering,2025,1,True,97.5,1,False,8.48,70.5,0,improving,1,3.4,17,0.0,0,none,4.3,0
+2bdafc2c-9186-4269-b1e7-599af32b31b6,24BECL178,Harsh Sharma,harsh.sharma178@ldrphackathon.edu.in,Civil Engineering,2024,4,False,72.2,6,False,6.6,67.9,2,declining,11,32.6,3,37.4,1,applied,14.2,0
+37846f1a-1ea6-4980-bf7a-b225cfeb6479,23BECE179,Aditi Gohil,aditi.gohil179@ldrphackathon.edu.in,Computer Engineering,2023,3,True,94.2,1,False,7.77,83.9,0,improving,0,9.9,6,0.0,0,active,14.4,0
+86327573-6b65-45d4-824e-f14509a3ab08,22BEME180,Kiran Kumar,kiran.kumar180@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,90.9,1,False,7.36,83.5,0,stable,1,6.3,9,0.0,0,active,7.1,0
+49e4c7f4-b2b8-4cae-a0bf-c3f7ca85190f,23BEME181,Swati Joshi,swati.joshi181@ldrphackathon.edu.in,Mechanical Engineering,2023,4,False,85.3,1,False,7.2,82.9,0,improving,3,5.0,6,0.0,0,active,14.1,0
+04358443-247d-4945-9272-ddc2dcdf5030,25BECL182,Gaurav Sharma,gaurav.sharma182@ldrphackathon.edu.in,Civil Engineering,2025,4,True,96.5,2,False,9.67,77.7,0,improving,0,12.2,7,0.0,0,none,8.5,0
+6bdcf369-de8d-4717-bfe8-e2797d461817,22BEME183,Dev Shah,dev.shah183@ldrphackathon.edu.in,Mechanical Engineering,2022,1,True,81.5,1,False,9.58,77.0,0,stable,2,12.2,11,0.0,0,active,9.2,0
+f87296e2-a7b1-420a-9556-bb6654d9e71f,25BEEC184,Yash Vyas,yash.vyas184@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,52.9,4,False,3.05,45.5,4,declining,30,83.9,1,21.4,4,applied,16.2,1
+8a82f118-b7dc-40a4-91cd-6f8cc18943a3,25BECE185,Zoya Verma,zoya.verma185@ldrphackathon.edu.in,Computer Engineering,2025,4,False,51.6,4,False,4.64,36.1,7,declining,33,93.7,0,15.1,2,none,34.3,1
+96a946ae-95e8-4bf0-94de-27da48907e3e,23BEME186,Kiran Zala,kiran.zala186@ldrphackathon.edu.in,Mechanical Engineering,2023,1,True,87.6,1,False,7.29,82.8,0,improving,2,0.8,13,0.0,0,none,9.3,0
+737821c4-bc87-4efc-8d2f-dd2a14270d46,25BEME187,Meera Chauhan,meera.chauhan187@ldrphackathon.edu.in,Mechanical Engineering,2025,1,False,63.7,5,False,5.18,54.5,1,stable,4,48.9,6,73.3,2,none,23.2,0
+7fe175b2-e399-4bb0-ae75-278f6878ea54,24BEME188,Rohan Shah,rohan.shah188@ldrphackathon.edu.in,Mechanical Engineering,2024,4,False,72.7,6,False,5.65,55.4,3,declining,14,27.8,4,46.0,1,none,22.1,0
+0ef4562e-f4cb-417a-a050-e56434148aab,23BEIT189,Zoya Mehta,zoya.mehta189@ldrphackathon.edu.in,Information Technology,2023,4,False,65.6,3,True,5.39,64.0,2,declining,9,23.8,5,32.1,0,active,20.3,0
+729a8263-3d49-4ed4-b2b6-20bded2f8d5f,23BECL190,Zoya Patel,zoya.patel190@ldrphackathon.edu.in,Civil Engineering,2023,3,True,95.2,1,False,9.13,93.7,0,stable,1,11.0,10,0.0,0,active,9.0,0
+1ed2e8be-a8ba-479a-84df-a511bf55ad59,25BEEC191,Sneha Zala,sneha.zala191@ldrphackathon.edu.in,Electronics & Communication,2025,5,False,75.5,4,False,5.25,58.9,1,improving,12,30.5,7,54.7,1,none,27.9,0
+82b27dc6-3a3b-464b-8e20-d67a6798cbe2,23BECE192,Kabir Zala,kabir.zala192@ldrphackathon.edu.in,Computer Engineering,2023,3,False,80.7,2,False,9.59,83.1,0,stable,2,10.7,17,0.0,0,none,12.5,0
+5c2e10ff-952d-4985-900b-660547c66510,24BEME193,Tanvi Patel,tanvi.patel193@ldrphackathon.edu.in,Mechanical Engineering,2024,3,True,52.1,7,True,5.16,39.1,4,declining,13,84.5,2,7.1,2,delayed,47.6,1
+e387275f-f209-4979-9b72-35b6d4fd9d7c,23BECL194,Kiran Raval,kiran.raval194@ldrphackathon.edu.in,Civil Engineering,2023,2,False,79.0,1,False,9.59,95.4,0,improving,0,0.2,14,0.0,0,active,13.2,0
+0ee64ad6-1785-477e-9028-f060f56b1b53,23BEME195,Rohan Gohil,rohan.gohil195@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,97.8,1,False,9.66,71.9,0,declining,0,5.7,19,0.0,0,none,12.0,0
+aaa72224-f8fb-4b82-b003-2b59bcdd8a33,24BECL196,Aarav Trivedi,aarav.trivedi196@ldrphackathon.edu.in,Civil Engineering,2024,3,False,59.9,13,True,4.82,28.4,7,stable,29,67.9,2,18.4,3,applied,17.7,1
+c241cd83-dbef-40db-bcef-efc2368440aa,25BEME197,Chirag Panchal,chirag.panchal197@ldrphackathon.edu.in,Mechanical Engineering,2025,2,True,84.8,1,False,9.06,83.8,0,declining,0,1.7,17,0.0,0,none,6.3,0
+bd30fe59-0c72-4b22-8ee3-22b32d960da1,23BECL198,Ananya Doshi,ananya.doshi198@ldrphackathon.edu.in,Civil Engineering,2023,4,False,80.3,1,False,7.84,93.7,0,stable,2,7.7,22,0.0,0,none,10.8,0
+b10658bc-108a-4b2a-9eb3-2e379a00e8a1,24BECE199,Abhishek Sharma,abhishek.sharma199@ldrphackathon.edu.in,Computer Engineering,2024,5,False,89.0,0,False,7.65,86.4,0,improving,3,12.5,12,0.0,0,none,13.6,0
+8a4705a4-96f3-4fca-ba4c-4b42c5ce3758,22BECE200,Varun Vora,varun.vora200@ldrphackathon.edu.in,Computer Engineering,2022,2,True,37.3,8,True,4.77,45.5,7,declining,26,81.5,3,11.1,5,applied,19.7,1
+65134327-a8a1-4077-8a83-2bf84ca07184,22BECL201,Siddharth Shah,siddharth.shah201@ldrphackathon.edu.in,Civil Engineering,2022,3,True,80.2,2,False,7.32,89.9,0,improving,3,12.3,6,0.0,0,none,4.8,0
+e815e929-5175-4284-a150-a535c3a1b74e,24BEME202,Gaurav Singh,gaurav.singh202@ldrphackathon.edu.in,Mechanical Engineering,2024,3,False,93.0,1,False,7.13,92.7,0,improving,0,0.1,18,0.0,0,active,7.5,0
+d306faf6-4efe-4045-8799-036387c37bfe,23BEEC203,Sneha Solanki,sneha.solanki203@ldrphackathon.edu.in,Electronics & Communication,2023,4,True,50.5,8,True,4.41,35.9,4,declining,36,96.6,3,22.6,0,delayed,41.9,1
+b7484ecf-7922-4409-abca-8ab8f5be197b,25BECE204,Rahul Panchal,rahul.panchal204@ldrphackathon.edu.in,Computer Engineering,2025,1,True,50.6,7,True,3.59,38.5,6,declining,16,78.3,2,28.3,5,none,15.2,1
+62c15d97-341c-425e-b8f2-c41477ddf181,25BECE205,Nikhil Panchal,nikhil.panchal205@ldrphackathon.edu.in,Computer Engineering,2025,1,False,87.5,1,False,8.37,72.8,0,stable,0,12.6,10,0.0,0,active,6.7,0
+e64ebd84-932c-4f48-8061-402dcc8fdc7e,22BEIT206,Aditi Bhatt,aditi.bhatt206@ldrphackathon.edu.in,Information Technology,2022,3,False,93.8,0,False,8.53,84.1,0,declining,3,9.8,10,0.0,0,none,9.1,0
+3a187f44-40c1-456c-b68d-16c71434cf66,24BECL207,Esha Chauhan,esha.chauhan207@ldrphackathon.edu.in,Civil Engineering,2024,3,True,62.1,3,False,6.23,62.4,3,declining,6,26.3,6,59.7,0,none,27.8,0
+a10eec9d-8836-4c92-9ec2-4fa1da1b834f,23BEIT208,Zoya Gupta,zoya.gupta208@ldrphackathon.edu.in,Information Technology,2023,1,False,71.4,6,False,5.7,66.1,2,improving,4,54.3,4,34.6,2,none,15.1,0
+d4b76f9f-6096-4f5d-aada-0dbaa6b62c30,25BECE209,Sakshi Panchal,sakshi.panchal209@ldrphackathon.edu.in,Computer Engineering,2025,3,False,39.5,7,True,4.76,29.7,5,stable,40,80.2,1,15.4,3,none,35.6,1
+3b2e64b6-c0dd-4e1c-87f8-de03640448ed,23BECE210,Harsh Panchal,harsh.panchal210@ldrphackathon.edu.in,Computer Engineering,2023,3,False,86.5,1,False,8.35,82.4,0,improving,1,9.7,19,0.0,0,active,6.4,0
+52c2e89d-53c7-4823-9f08-d57dc5a05e18,23BECL211,Esha Solanki,esha.solanki211@ldrphackathon.edu.in,Civil Engineering,2023,3,False,37.0,6,True,4.24,35.8,6,declining,35,86.4,2,33.2,3,delayed,39.3,1
+92958986-f2f2-4cde-a198-2cad6c994786,23BEME212,Kavya Vyas,kavya.vyas212@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,81.7,2,False,7.54,87.8,0,stable,0,3.4,18,0.0,0,active,4.0,0
+4185b988-8a7d-4708-9ff1-d32ed4667dad,25BECL213,Gaurav Zala,gaurav.zala213@ldrphackathon.edu.in,Civil Engineering,2025,1,False,90.3,2,False,7.41,82.5,0,improving,0,13.5,19,0.0,0,none,8.7,0
+7d7da336-3b58-46ac-9712-ab3bad98cd9f,25BECL214,Kavya Pandya,kavya.pandya214@ldrphackathon.edu.in,Civil Engineering,2025,4,False,93.2,2,False,8.21,76.6,0,stable,0,4.2,19,0.0,0,none,5.4,0
+bb936ec2-56b4-47cc-801e-c1dc55897072,22BEIT215,Aishwarya Patel,aishwarya.patel215@ldrphackathon.edu.in,Information Technology,2022,2,True,84.5,1,False,8.21,85.2,0,improving,3,8.5,14,0.0,0,none,15.6,0
+600526a6-9903-4000-bb7b-8128385ef994,25BECL216,Ishaan Panchal,ishaan.panchal216@ldrphackathon.edu.in,Civil Engineering,2025,3,False,89.8,2,False,7.46,92.5,0,improving,1,6.7,11,0.0,0,active,5.9,0
+22da1a8f-f826-4cc8-adf9-f651dbaf7a60,22BEEC217,Harsh Raval,harsh.raval217@ldrphackathon.edu.in,Electronics & Communication,2022,5,True,36.4,13,True,3.43,30.4,3,declining,35,69.2,3,21.5,2,delayed,43.5,1
+4a92dceb-6c59-44f9-92b8-3cfab3b18df2,25BECE218,Utkarsh Patel,utkarsh.patel218@ldrphackathon.edu.in,Computer Engineering,2025,2,False,55.5,12,True,4.28,38.9,4,declining,32,50.0,1,3.0,4,delayed,29.1,1
+4dd26063-4c63-49ba-918f-33a3c41eb914,23BECL219,Aishwarya Patel,aishwarya.patel219@ldrphackathon.edu.in,Civil Engineering,2023,3,True,40.5,12,False,3.63,42.8,5,declining,18,72.7,3,20.1,4,none,31.3,1
+215e0587-ebd2-466f-a44a-bacdc628eb9f,24BEIT220,Rahul Verma,rahul.verma220@ldrphackathon.edu.in,Information Technology,2024,4,False,94.7,2,False,8.25,79.8,0,improving,1,11.4,20,0.0,0,none,18.1,0
+3d5ed5a8-beb0-4794-a681-04980922326f,22BEME221,Neha Sharma,neha.sharma221@ldrphackathon.edu.in,Mechanical Engineering,2022,2,True,82.7,1,False,8.02,83.9,0,stable,2,3.7,8,0.0,0,none,14.1,0
+34915f2c-598f-4585-8291-2c1f7852a28f,23BEIT222,Yash Trivedi,yash.trivedi222@ldrphackathon.edu.in,Information Technology,2023,2,False,54.4,7,True,3.36,26.8,4,declining,19,60.1,1,29.3,4,none,46.2,1
+3a7b95b2-9b52-4e95-8618-41373a4edeaf,25BEIT223,Vivek Patel,vivek.patel223@ldrphackathon.edu.in,Information Technology,2025,4,False,46.5,13,True,4.89,33.7,7,improving,28,64.0,1,26.3,0,none,36.0,1
+55089bd2-a521-4710-8dbb-0302e63fc1a4,22BECL224,Abhishek Panchal,abhishek.panchal224@ldrphackathon.edu.in,Civil Engineering,2022,2,True,63.7,6,False,5.02,60.5,3,declining,5,31.4,6,68.8,1,none,15.1,1
+6a5e90a1-e0b8-408c-824d-7b568d6e489c,24BECL225,Rohan Desai,rohan.desai225@ldrphackathon.edu.in,Civil Engineering,2024,3,False,85.6,1,False,7.57,73.4,0,improving,1,12.2,14,0.0,0,active,12.0,0
+d52943c7-8fc4-4a32-955a-6b72058942fa,23BECE226,Gaurav Pandya,gaurav.pandya226@ldrphackathon.edu.in,Computer Engineering,2023,4,False,75.9,6,False,6.41,51.9,2,stable,13,21.7,2,61.1,0,applied,30.0,0
+5a34db08-a91c-4568-af6d-2ca4ac9ac8c3,25BEIT227,Rahul Kumar,rahul.kumar227@ldrphackathon.edu.in,Information Technology,2025,2,False,67.8,4,False,5.36,58.2,3,stable,6,54.3,4,46.0,2,none,20.1,1
+c372ace8-7dca-4235-80fe-cb61d3d9aa98,24BECL228,Varun Solanki,varun.solanki228@ldrphackathon.edu.in,Civil Engineering,2024,5,False,97.0,1,False,8.59,92.1,0,improving,1,5.2,16,0.0,0,none,13.8,0
+b7ed1a05-1b84-4333-ab56-52ab5714f50a,25BECL229,Nikhil Chauhan,nikhil.chauhan229@ldrphackathon.edu.in,Civil Engineering,2025,4,False,88.7,1,False,7.58,70.6,0,stable,2,14.1,8,0.0,0,active,5.0,0
+ff92f2d2-264e-436f-b8b7-f8c9532bcfc9,25BEIT230,Kiran Shah,kiran.shah230@ldrphackathon.edu.in,Information Technology,2025,1,False,98.4,0,False,7.5,87.0,0,stable,2,3.4,15,0.0,0,none,13.3,0
+c368b691-57ee-42cf-a82c-e017a7cd6031,22BECE231,Ananya Doshi,ananya.doshi231@ldrphackathon.edu.in,Computer Engineering,2022,2,False,87.6,2,False,8.53,73.5,0,stable,1,8.9,20,0.0,0,none,11.4,0
+b06fddcd-0a50-4237-b720-d2516286790b,24BEEC232,Yash Parmar,yash.parmar232@ldrphackathon.edu.in,Electronics & Communication,2024,2,True,67.1,4,True,5.0,63.8,1,stable,9,30.0,6,30.4,2,active,16.1,0
+d58c2a94-7e63-4c41-93a7-66ca49285bfa,23BEEC233,Aarav Parmar,aarav.parmar233@ldrphackathon.edu.in,Electronics & Communication,2023,2,False,87.0,0,False,9.02,80.1,0,improving,2,1.2,13,0.0,0,none,7.1,0
+df0525b2-5a6b-4e35-b160-b5649ffc8126,25BEEC234,Jiya Sharma,jiya.sharma234@ldrphackathon.edu.in,Electronics & Communication,2025,2,False,45.7,11,True,3.98,29.0,7,declining,29,51.1,0,9.9,3,applied,32.5,1
+40827a7a-1161-4692-bd29-c1e4d2f67753,23BEIT235,Aarav Pandya,aarav.pandya235@ldrphackathon.edu.in,Information Technology,2023,2,False,73.2,4,False,5.59,64.4,1,improving,4,29.3,5,33.2,2,applied,13.2,0
+8dc4ff63-4b3a-495f-ba35-2f53747c6908,22BEME236,Diya Vora,diya.vora236@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,75.9,3,False,5.94,67.6,1,stable,14,53.6,4,37.1,1,none,33.3,0
+da86a5ee-c056-466e-8bfd-e4156b97cc2e,25BEEC237,Pranav Joshi,pranav.joshi237@ldrphackathon.edu.in,Electronics & Communication,2025,2,True,82.5,0,False,8.23,70.4,0,stable,0,5.9,13,0.0,0,active,19.4,0
+199c21b1-a335-4508-894b-0e8347385991,23BEME238,Rohan Sharma,rohan.sharma238@ldrphackathon.edu.in,Mechanical Engineering,2023,2,False,50.6,14,True,4.35,39.6,5,stable,16,74.4,2,34.4,4,delayed,44.3,1
+d13ecc26-e9a2-4224-bb13-8f164a8452b8,24BEME239,Esha Kumar,esha.kumar239@ldrphackathon.edu.in,Mechanical Engineering,2024,4,False,66.1,5,True,5.98,52.4,1,stable,13,52.0,6,37.2,0,active,16.0,1
+6d572ca2-f53d-4b20-a91d-37dce667df6e,25BEEC240,Aarav Solanki,aarav.solanki240@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,90.7,1,False,7.72,88.7,0,stable,3,2.8,21,0.0,0,active,13.0,0
+6263d3a2-ceca-4380-a5d5-6c850780ee31,22BEEC241,Dev Bhatt,dev.bhatt241@ldrphackathon.edu.in,Electronics & Communication,2022,3,True,81.7,0,False,8.36,72.6,0,improving,3,9.9,22,0.0,0,none,2.9,0
+bc4b4458-c9d9-4a30-bb9e-0a7bf54fdb18,22BEIT242,Kabir Solanki,kabir.solanki242@ldrphackathon.edu.in,Information Technology,2022,3,False,56.0,4,True,4.77,42.2,6,declining,31,63.3,0,25.7,4,none,52.8,0
+753120ce-c065-469d-bae9-1acf7d89ae0c,22BEIT243,Kavya Parmar,kavya.parmar243@ldrphackathon.edu.in,Information Technology,2022,2,True,83.1,2,False,8.55,84.5,0,stable,2,10.1,19,0.0,0,active,5.0,0
+572518ef-6048-457e-a05f-4721ba93413f,24BEME244,Harsh Parmar,harsh.parmar244@ldrphackathon.edu.in,Mechanical Engineering,2024,5,False,66.4,4,False,6.38,54.9,2,stable,13,28.4,6,39.6,1,active,34.0,0
+da59914f-a2c5-43d6-a617-4a1f8edd8342,22BEME245,Ananya Singh,ananya.singh245@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,84.2,1,False,7.66,78.2,0,stable,2,13.8,22,0.0,0,active,3.7,0
+17e1ae1a-66b9-40f7-93b8-50c6363a6811,23BECE246,Neha Panchal,neha.panchal246@ldrphackathon.edu.in,Computer Engineering,2023,4,False,66.2,6,True,6.32,61.6,1,stable,6,37.1,7,61.6,0,none,25.3,1
+ae847db8-225b-4569-811c-d89846e1abe3,25BECL247,Chirag Shah,chirag.shah247@ldrphackathon.edu.in,Civil Engineering,2025,5,False,86.9,0,False,7.69,87.0,0,stable,0,9.5,18,0.0,0,active,7.5,0
+d250ef6a-cfa0-4691-a32b-71814a0b4812,23BECL248,Priya Bhatt,priya.bhatt248@ldrphackathon.edu.in,Civil Engineering,2023,3,False,98.4,1,False,8.6,72.3,0,improving,3,2.2,16,0.0,0,active,10.6,0
+58f04a3d-5f44-47f7-8b2c-728d2f7ff6c2,25BECL249,Neha Sharma,neha.sharma249@ldrphackathon.edu.in,Civil Engineering,2025,2,False,80.7,0,False,7.62,80.3,0,improving,1,3.6,14,0.0,0,none,7.8,0
+94f1d02e-712a-4fa2-8a93-ec94b7173a12,22BEIT250,Sneha Vyas,sneha.vyas250@ldrphackathon.edu.in,Information Technology,2022,2,True,70.3,2,False,6.78,59.2,1,improving,11,41.8,5,32.0,1,applied,26.5,1
+1994ee84-9fa6-4253-8aa7-58340c4bf0c6,22BEIT251,Aryan Gupta,aryan.gupta251@ldrphackathon.edu.in,Information Technology,2022,5,False,94.8,0,False,9.19,77.9,0,improving,2,3.1,12,0.0,0,active,11.8,0
+857e2eab-f5dd-4ef2-9d65-30aab8b1131a,25BECL252,Vivek Modi,vivek.modi252@ldrphackathon.edu.in,Civil Engineering,2025,5,False,85.7,2,False,7.76,71.6,0,improving,2,0.8,6,0.0,0,active,9.0,0
+00867289-50d2-472f-8b58-3b9d5052b41b,22BEEC253,Aditi Singh,aditi.singh253@ldrphackathon.edu.in,Electronics & Communication,2022,4,False,67.3,2,False,6.56,57.2,2,declining,12,53.8,6,71.7,0,applied,14.7,0
+4808b9da-9f42-4991-a79f-6ade7efebc83,25BEEC254,Samarth Modi,samarth.modi254@ldrphackathon.edu.in,Electronics & Communication,2025,2,False,85.3,1,False,9.64,83.0,0,stable,2,13.2,6,0.0,0,none,6.1,0
+d7951913-5e28-44e1-badf-b476a39f4723,23BEME255,Chirag Modi,chirag.modi255@ldrphackathon.edu.in,Mechanical Engineering,2023,2,True,70.0,5,False,5.59,57.5,3,declining,6,40.3,7,66.0,1,active,26.6,0
+3e3b75d0-5dc3-4bdd-bb1f-4d60316a4051,25BECE256,Gaurav Solanki,gaurav.solanki256@ldrphackathon.edu.in,Computer Engineering,2025,5,False,69.8,2,True,6.31,62.6,1,improving,10,53.6,4,49.9,1,applied,29.0,1
+ebae36d5-7f53-4fbf-bea2-3b504fc588e2,22BECE257,Vivek Zala,vivek.zala257@ldrphackathon.edu.in,Computer Engineering,2022,2,True,82.7,0,False,8.89,82.4,0,improving,3,10.7,17,0.0,0,active,17.3,0
+68171a5d-02a3-440a-ad1a-7cfc20fdaddd,23BECE258,Jiya Gupta,jiya.gupta258@ldrphackathon.edu.in,Computer Engineering,2023,1,True,97.5,0,False,9.67,89.7,0,improving,3,13.0,21,0.0,0,none,17.6,0
+a3c94f2d-4cc6-4044-8bf3-0782626d5d74,25BEME259,Ananya Zala,ananya.zala259@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,70.6,6,False,6.15,61.2,3,declining,5,35.8,2,69.5,0,none,22.5,0
+b1abe090-dc0e-4606-b6c6-2a7a4b40f5c3,25BEIT260,Aishwarya Solanki,aishwarya.solanki260@ldrphackathon.edu.in,Information Technology,2025,5,False,74.4,4,False,5.53,66.1,2,stable,6,36.2,7,50.3,0,applied,29.0,0
+e4fbabc0-d916-4589-bf96-f01b7c37fa4d,23BECL261,Samarth Vyas,samarth.vyas261@ldrphackathon.edu.in,Civil Engineering,2023,2,True,49.7,7,False,3.4,39.4,3,stable,37,58.2,0,3.2,5,applied,29.5,1
+b9c1ea35-16dc-48f1-861f-6d28b65490aa,23BEME262,Sakshi Parmar,sakshi.parmar262@ldrphackathon.edu.in,Mechanical Engineering,2023,2,True,89.6,2,False,7.52,73.8,0,stable,0,6.3,15,0.0,0,none,7.2,0
+b7acede1-f7f0-4c78-95bc-22010578d443,23BECE263,Aarav Zala,aarav.zala263@ldrphackathon.edu.in,Computer Engineering,2023,4,True,69.0,2,False,5.43,58.5,2,stable,10,35.5,6,57.0,0,none,15.5,0
+86ef77ba-edeb-4adc-9e92-797ffec5bb8d,22BECE264,Ishaan Mehta,ishaan.mehta264@ldrphackathon.edu.in,Computer Engineering,2022,1,False,57.6,14,True,3.52,45.8,7,declining,25,99.7,1,23.5,3,delayed,45.0,1
+3eaa15f9-bade-48dd-8496-3b4ed9b16f72,22BEIT265,Pranav Trivedi,pranav.trivedi265@ldrphackathon.edu.in,Information Technology,2022,2,False,93.5,2,False,8.32,73.2,1,stable,2,7.9,22,100.0,0,active,14.5,0
+41925bbe-e7c6-45ea-bfdb-723eae6e04a6,22BEIT266,Yash Modi,yash.modi266@ldrphackathon.edu.in,Information Technology,2022,3,False,83.9,2,False,7.78,85.0,0,stable,1,9.2,21,0.0,0,none,10.9,0
+9518426f-c846-4325-8116-b326c1760b2e,23BECL267,Pooja Joshi,pooja.joshi267@ldrphackathon.edu.in,Civil Engineering,2023,1,True,73.2,3,False,5.75,52.7,2,stable,14,27.4,7,39.1,2,active,29.3,0
+3a358b4a-88bd-41a1-9f27-868a8c1a6b74,24BECL268,Aarav Verma,aarav.verma268@ldrphackathon.edu.in,Civil Engineering,2024,3,False,90.6,0,False,7.6,91.7,0,stable,3,13.7,7,0.0,0,active,10.7,0
+eccb6c45-ae38-48ba-8c25-31c40762055c,24BECL269,Varun Vyas,varun.vyas269@ldrphackathon.edu.in,Civil Engineering,2024,5,True,89.6,2,False,8.49,75.4,0,stable,2,1.0,10,0.0,0,none,17.1,0
+f963c374-2fdd-45d7-b743-f01a92930cf4,23BEME270,Meera Zala,meera.zala270@ldrphackathon.edu.in,Mechanical Engineering,2023,2,True,93.4,2,False,8.95,77.1,0,improving,1,5.6,15,0.0,0,active,11.5,0
+88758e21-5243-48db-9cb7-22a158551f3c,22BEEC271,Jiya Sharma,jiya.sharma271@ldrphackathon.edu.in,Electronics & Communication,2022,3,True,69.0,3,True,6.32,57.0,2,stable,6,46.9,2,67.0,0,applied,27.6,0
+c25c9260-7db8-40fb-bf52-33806d6146cb,22BECL272,Aarav Singh,aarav.singh272@ldrphackathon.edu.in,Civil Engineering,2022,5,False,79.8,1,False,7.37,89.9,0,stable,0,8.7,15,0.0,0,active,7.8,0
+89290541-2beb-4de9-8fdd-9508a2fd9ed5,24BEEC273,Utkarsh Doshi,utkarsh.doshi273@ldrphackathon.edu.in,Electronics & Communication,2024,1,True,35.4,13,True,3.3,29.8,3,declining,16,97.2,2,20.1,3,none,27.5,0
+3de62b6c-0409-4616-879b-c52f9d675efe,25BECL274,Aryan Mehta,aryan.mehta274@ldrphackathon.edu.in,Civil Engineering,2025,1,True,33.6,10,True,4.94,37.6,7,declining,26,80.8,2,11.6,3,applied,45.3,1
+2a0d1b99-44e5-4329-8d38-50e3d93d66e2,25BEIT275,Meera Mehta,meera.mehta275@ldrphackathon.edu.in,Information Technology,2025,1,False,41.3,14,False,3.93,46.5,6,declining,40,80.8,2,13.7,4,delayed,33.1,1
+4d0daf52-ba1b-4696-9bc6-1c8871ed8aa2,22BEME276,Rhea Pandya,rhea.pandya276@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,90.4,0,False,8.15,88.6,0,improving,0,11.9,20,0.0,0,none,12.6,0
+6d182931-5541-4010-8b0a-361e74559562,23BECE277,Yash Raval,yash.raval277@ldrphackathon.edu.in,Computer Engineering,2023,1,True,90.1,1,False,7.99,88.0,0,improving,0,11.1,21,0.0,0,active,12.7,0
+38fb66fe-4793-45c4-aeca-132c0cc84e05,22BECL278,Utkarsh Desai,utkarsh.desai278@ldrphackathon.edu.in,Civil Engineering,2022,2,False,35.3,13,False,3.59,38.1,6,declining,18,90.9,0,26.5,3,delayed,36.3,1
+f195c00c-5780-43ab-a6f4-473a6d4e303b,25BECL279,Jiya Joshi,jiya.joshi279@ldrphackathon.edu.in,Civil Engineering,2025,3,False,96.7,1,False,9.54,88.7,0,stable,0,8.7,22,0.0,0,none,17.3,0
+6023c0a0-f008-4a6c-b3e6-7deec9dadeab,24BEIT280,Kiran Shah,kiran.shah280@ldrphackathon.edu.in,Information Technology,2024,1,False,40.5,4,True,3.75,28.9,7,declining,24,71.8,1,23.2,5,none,22.5,1
+54b07553-0033-4e0f-8766-4aedeb2873b6,25BEEC281,Gaurav Singh,gaurav.singh281@ldrphackathon.edu.in,Electronics & Communication,2025,5,False,34.2,4,True,4.38,47.3,6,declining,16,82.1,3,30.1,2,applied,52.2,1
+e99f79e9-c13b-449f-a18d-e4cd3f0e72af,25BEME282,Kiran Chauhan,kiran.chauhan282@ldrphackathon.edu.in,Mechanical Engineering,2025,2,True,50.1,13,True,4.51,27.5,4,stable,30,68.3,0,19.9,4,none,38.2,0
+abe56117-b1f3-4b48-8a21-924cf3f44bd3,23BEIT283,Aishwarya Kumar,aishwarya.kumar283@ldrphackathon.edu.in,Information Technology,2023,3,True,79.8,1,False,8.83,87.4,0,stable,2,9.2,16,0.0,0,active,10.4,0
+77496567-af3f-4c14-a2d8-0a4906acbe9c,24BEME284,Sneha Panchal,sneha.panchal284@ldrphackathon.edu.in,Mechanical Engineering,2024,5,False,62.5,6,False,6.41,51.0,3,stable,13,25.9,2,59.5,1,none,24.9,1
+60d3a51b-fd8e-45bc-bba9-e64e267bf2f1,23BEIT285,Abhishek Sharma,abhishek.sharma285@ldrphackathon.edu.in,Information Technology,2023,4,False,40.4,8,True,4.25,45.5,3,declining,33,72.3,1,9.1,2,none,34.4,1
+95adf2b8-1692-44fc-854c-62b797ef64ae,24BEIT286,Chirag Mehta,chirag.mehta286@ldrphackathon.edu.in,Information Technology,2024,3,False,93.4,1,False,7.72,81.4,0,stable,1,8.7,17,0.0,0,active,13.6,0
+6085382f-732d-4183-a225-df81632d34c6,22BEIT287,Harsh Chauhan,harsh.chauhan287@ldrphackathon.edu.in,Information Technology,2022,2,False,75.3,6,True,6.27,55.9,3,declining,10,20.4,5,47.2,2,none,26.4,1
+0e1f8159-534a-49a3-afe2-6ce60161d576,24BECL288,Tanvi Zala,tanvi.zala288@ldrphackathon.edu.in,Civil Engineering,2024,5,False,65.7,2,True,5.7,62.8,3,stable,15,43.5,3,53.4,0,active,22.8,0
+30e53d8f-c1dd-46da-bdb3-df0fb7a913f2,22BEIT289,Sneha Verma,sneha.verma289@ldrphackathon.edu.in,Information Technology,2022,3,False,72.2,4,True,6.11,46.3,1,stable,7,53.3,7,35.5,0,applied,31.1,1
+1b57dc5b-0a3f-47e7-bf7a-a04da1dbff81,23BECL290,Diya Vora,diya.vora290@ldrphackathon.edu.in,Civil Engineering,2023,2,False,75.1,5,False,6.38,60.9,2,stable,9,29.0,2,42.5,1,active,18.5,0
+a453750a-f28c-451c-b662-7b8d0e9cf55d,24BEEC291,Ishaan Chauhan,ishaan.chauhan291@ldrphackathon.edu.in,Electronics & Communication,2024,1,True,81.7,1,False,8.51,81.2,0,stable,0,13.7,14,0.0,0,active,2.6,0
+efe0c320-79e0-4b0e-acea-52957c53bfa0,25BEEC292,Aditi Pandya,aditi.pandya292@ldrphackathon.edu.in,Electronics & Communication,2025,1,True,91.6,1,False,7.96,80.2,0,improving,3,7.2,18,0.0,0,active,11.7,1
+5241d16e-33ff-4ac1-8e41-b0c14e8fc108,22BEME293,Meera Parmar,meera.parmar293@ldrphackathon.edu.in,Mechanical Engineering,2022,5,False,86.2,2,False,8.78,79.5,0,stable,2,1.2,20,0.0,0,none,13.7,0
+4544c161-dcd0-4f1e-a347-b8759f1206d4,25BEIT294,Jiya Singh,jiya.singh294@ldrphackathon.edu.in,Information Technology,2025,3,False,85.4,0,False,8.24,74.9,0,improving,0,10.8,13,0.0,0,none,9.0,0
+55999120-7a08-4b67-9cc6-85c7a5c9b07a,25BEEC295,Deepak Chauhan,deepak.chauhan295@ldrphackathon.edu.in,Electronics & Communication,2025,5,True,66.7,2,True,6.45,60.3,1,stable,14,50.5,6,36.7,0,applied,9.0,1
+4ce35641-de32-4858-b824-b7972e887021,25BEIT296,Vivek Shah,vivek.shah296@ldrphackathon.edu.in,Information Technology,2025,2,True,51.0,8,False,3.89,24.8,3,declining,38,90.9,0,17.4,3,none,47.2,1
+d4bfd075-1211-4aa7-b652-2095eea3b5c2,24BEME297,Diya Doshi,diya.doshi297@ldrphackathon.edu.in,Mechanical Engineering,2024,3,True,94.3,0,False,7.97,73.1,0,improving,3,2.5,17,0.0,0,active,9.9,0
+1b861a0b-ad05-4bfe-b075-10e9e94ac3c5,23BEIT298,Dev Solanki,dev.solanki298@ldrphackathon.edu.in,Information Technology,2023,3,False,46.6,4,True,4.5,36.6,3,declining,34,90.4,3,24.2,3,none,40.6,1
+190b03f4-2221-4d2f-bbfb-40b0f8f767e0,23BEME299,Ishaan Zala,ishaan.zala299@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,90.5,0,False,9.13,79.0,0,improving,1,2.9,22,0.0,0,active,13.1,0
+47a88cd0-5d06-4da7-b18e-e7521e06f071,23BECL300,Varun Solanki,varun.solanki300@ldrphackathon.edu.in,Civil Engineering,2023,3,False,55.9,14,False,3.99,24.5,6,stable,13,82.2,2,7.3,4,delayed,39.7,0
+19b6e7e2-ab96-4473-ba53-9f74c500dc1c,22BEME301,Dev Modi,dev.modi301@ldrphackathon.edu.in,Mechanical Engineering,2022,1,True,32.9,12,True,4.53,36.6,4,declining,18,87.4,2,8.1,2,delayed,24.1,1
+402ca654-2bfe-4758-80dc-8ac733f4033e,23BEME302,Sakshi Gupta,sakshi.gupta302@ldrphackathon.edu.in,Mechanical Engineering,2023,1,False,45.1,7,False,3.23,30.5,6,declining,18,81.6,2,7.1,3,none,42.7,1
+06a37b7d-f920-48ba-86e8-6f8f264b9f9d,22BECE303,Varun Chauhan,varun.chauhan303@ldrphackathon.edu.in,Computer Engineering,2022,3,False,66.1,3,False,6.71,65.8,3,stable,12,49.9,2,48.5,1,applied,24.0,0
+ab4f044f-371a-4448-a12e-3e3c2943272f,22BEEC304,Tanvi Modi,tanvi.modi304@ldrphackathon.edu.in,Electronics & Communication,2022,4,False,65.1,6,False,6.62,54.6,3,declining,11,45.7,6,31.5,1,active,29.9,0
+58910bdf-b8af-4116-8f25-f63f7e997d88,25BEIT305,Zoya Gupta,zoya.gupta305@ldrphackathon.edu.in,Information Technology,2025,1,True,86.3,0,False,7.87,86.8,0,improving,3,10.0,11,0.0,0,none,17.4,0
+a84d9a74-9ff8-4a10-97a2-03d99b4fb62d,25BEIT306,Varun Mehta,varun.mehta306@ldrphackathon.edu.in,Information Technology,2025,4,False,85.6,1,False,7.1,86.3,0,improving,2,8.0,15,0.0,0,none,15.6,0
+855a5773-e126-46f2-98d5-0925d65dd76b,23BECL307,Chirag Zala,chirag.zala307@ldrphackathon.edu.in,Civil Engineering,2023,4,False,60.4,14,True,3.07,30.2,3,declining,23,68.3,0,19.6,0,none,54.3,1
+b9fe91b0-c0a9-4f05-b15e-017db5ee53d6,25BEIT308,Siddharth Vora,siddharth.vora308@ldrphackathon.edu.in,Information Technology,2025,2,True,74.6,6,False,5.1,53.6,2,stable,12,38.4,2,51.2,2,active,24.8,0
+c1445201-0e89-43e8-97c8-9d97c6f4b864,23BEIT309,Varun Sharma,varun.sharma309@ldrphackathon.edu.in,Information Technology,2023,1,True,75.4,2,True,6.25,56.4,1,improving,12,53.3,2,43.2,1,active,17.4,0
+26f3bb3e-1bed-4e57-aa76-2146272f0754,24BEIT310,Jiya Sharma,jiya.sharma310@ldrphackathon.edu.in,Information Technology,2024,1,True,88.7,1,False,7.99,86.8,0,improving,3,6.9,10,0.0,0,none,5.1,0
+0a4f56ad-2d3f-480d-8458-97c19332451f,24BEME311,Pooja Shah,pooja.shah311@ldrphackathon.edu.in,Mechanical Engineering,2024,1,False,64.3,3,False,5.33,49.0,2,stable,14,47.8,3,40.7,1,active,23.5,0
+10258537-30ad-4360-9b4b-ed5c62d45e9a,23BEEC312,Kabir Parmar,kabir.parmar312@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,81.0,1,False,7.52,77.8,0,stable,3,14.0,10,0.0,0,none,18.7,0
+193b337d-4897-4225-bdfe-0a262640ab4e,24BECL313,Pooja Pandya,pooja.pandya313@ldrphackathon.edu.in,Civil Engineering,2024,4,False,98.4,2,False,8.57,93.6,0,improving,0,11.0,7,0.0,0,active,14.2,0
+bd2cebcd-34ef-43e2-a890-559505e711a6,25BEIT314,Vivek Gupta,vivek.gupta314@ldrphackathon.edu.in,Information Technology,2025,3,True,51.2,13,True,3.27,22.3,5,stable,33,83.6,0,34.2,5,none,34.6,1
+cec94fb0-7cd8-4f7b-a754-62da67148510,22BECL315,Rohan Raval,rohan.raval315@ldrphackathon.edu.in,Civil Engineering,2022,1,False,67.2,4,True,6.76,65.1,2,declining,15,51.1,7,74.7,2,active,12.4,0
+951283aa-a0bd-4751-bfcf-5b1f00ad52ee,25BEME316,Esha Gohil,esha.gohil316@ldrphackathon.edu.in,Mechanical Engineering,2025,3,True,75.8,6,False,6.68,58.6,1,declining,4,34.3,4,48.7,1,none,23.3,0
+9627958b-90b5-432a-87fd-c47da7497838,23BECE317,Sakshi Singh,sakshi.singh317@ldrphackathon.edu.in,Computer Engineering,2023,3,True,95.1,1,False,9.02,75.8,0,stable,1,3.9,21,0.0,0,active,13.8,0
+acc16cf6-e81f-4d19-b507-f179f6ace164,23BEME318,Zoya Vora,zoya.vora318@ldrphackathon.edu.in,Mechanical Engineering,2023,3,True,88.1,0,False,8.04,82.5,0,improving,2,9.4,21,0.0,0,active,8.7,0
+6e07eb14-0c54-4584-a4e1-64706af8edf8,24BEIT319,Harsh Gohil,harsh.gohil319@ldrphackathon.edu.in,Information Technology,2024,1,False,71.7,4,True,5.65,59.6,2,improving,4,30.1,6,58.8,1,none,13.2,0
+d7f12658-c050-4cd4-9803-8a809965a364,23BEIT320,Deepak Trivedi,deepak.trivedi320@ldrphackathon.edu.in,Information Technology,2023,4,False,84.2,2,False,8.04,83.9,0,improving,1,0.2,22,0.0,0,none,8.7,0
+7551b00f-b245-49eb-9180-36257dc2955f,23BEEC321,Dev Joshi,dev.joshi321@ldrphackathon.edu.in,Electronics & Communication,2023,2,True,94.3,2,False,9.26,83.7,0,improving,0,6.3,8,0.0,0,active,16.7,0
+137810bb-90e7-48b6-b261-d7307f282b5e,24BEME322,Pranav Vora,pranav.vora322@ldrphackathon.edu.in,Mechanical Engineering,2024,2,False,90.3,1,False,7.89,89.4,0,improving,1,12.9,10,0.0,0,active,7.5,0
+3f5cf569-2f75-48a7-8eda-71b7054723f7,25BEIT323,Diya Sharma,diya.sharma323@ldrphackathon.edu.in,Information Technology,2025,1,False,78.9,0,False,8.82,85.4,1,improving,2,0.6,15,100.0,0,active,15.6,0
+5c1bbf6f-6fba-4473-8ca1-fe97bdeadd5c,23BECL324,Siddharth Joshi,siddharth.joshi324@ldrphackathon.edu.in,Civil Engineering,2023,2,False,36.4,8,False,3.65,43.9,5,stable,31,62.1,0,3.5,2,applied,23.7,1
+ebca3797-5c3d-4d7f-8ee3-b4d7e191f27f,23BEEC325,Deepak Patel,deepak.patel325@ldrphackathon.edu.in,Electronics & Communication,2023,5,True,69.1,5,True,5.33,60.5,3,declining,9,54.3,5,39.6,0,active,11.0,0
+884d370a-9379-4ae1-8404-6537c5ed2f35,25BEIT326,Diya Bhatt,diya.bhatt326@ldrphackathon.edu.in,Information Technology,2025,1,False,89.4,0,False,8.38,80.0,1,improving,2,10.3,20,100.0,0,active,12.0,0
+f3bceadf-405b-4d5a-9478-3c91cc4aa3d0,23BEME327,Bhavya Pandya,bhavya.pandya327@ldrphackathon.edu.in,Mechanical Engineering,2023,5,False,52.2,14,True,4.05,38.9,6,declining,24,70.0,0,26.0,0,none,29.5,1
+3651bcdc-0d4a-4787-88cb-7307cbf88b72,25BECE328,Diya Gupta,diya.gupta328@ldrphackathon.edu.in,Computer Engineering,2025,4,False,72.0,6,False,6.7,53.2,3,stable,10,54.6,6,42.6,1,applied,11.3,0
+b574bdb9-564e-42d9-b1f6-4bdbf27f718d,23BECE329,Aditi Verma,aditi.verma329@ldrphackathon.edu.in,Computer Engineering,2023,3,False,62.4,3,True,5.59,52.0,3,stable,5,43.1,6,64.5,1,applied,15.9,0
+ba56a402-2107-4a11-a031-adffaff8e3a4,24BECL330,Deepak Trivedi,deepak.trivedi330@ldrphackathon.edu.in,Civil Engineering,2024,4,False,54.9,10,False,3.72,28.8,3,declining,26,51.8,1,19.5,1,applied,21.6,1
+76e1da35-8938-4641-ad5e-68f46ce5d051,25BEEC331,Zoya Verma,zoya.verma331@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,89.1,1,False,9.32,83.2,0,improving,3,8.9,18,0.0,0,none,15.8,0
+47c50c6a-e00a-4e98-944c-b92d8fd55ebd,22BEIT332,Siddharth Shah,siddharth.shah332@ldrphackathon.edu.in,Information Technology,2022,1,False,72.4,2,False,5.61,47.2,3,declining,9,34.4,2,59.8,1,applied,25.5,0
+079d39cf-6d9b-4426-b948-bb63d4b973e2,24BEIT333,Diya Trivedi,diya.trivedi333@ldrphackathon.edu.in,Information Technology,2024,2,False,51.7,10,True,3.44,39.5,6,declining,22,68.9,3,11.3,2,delayed,19.0,1
+fd4c5d71-39ac-4edd-8f40-9947f5ae9700,25BEEC334,Abhishek Doshi,abhishek.doshi334@ldrphackathon.edu.in,Electronics & Communication,2025,2,False,68.1,5,False,6.51,57.3,1,declining,4,30.4,6,48.1,1,none,28.1,1
+b9abfafa-d022-48eb-8dc1-e8c77a4ae76a,22BECL335,Siddharth Trivedi,siddharth.trivedi335@ldrphackathon.edu.in,Civil Engineering,2022,2,False,66.9,2,False,5.91,51.9,2,stable,9,27.0,5,41.3,2,none,28.6,1
+651300dd-6a60-4f23-90cd-3f79378e0fe7,23BEIT336,Meera Pandya,meera.pandya336@ldrphackathon.edu.in,Information Technology,2023,2,False,70.9,6,False,6.68,61.7,2,declining,7,32.7,3,40.8,2,active,19.1,0
+01e06e80-ab29-40d8-89e5-676378adcbc0,23BEIT337,Sneha Kumar,sneha.kumar337@ldrphackathon.edu.in,Information Technology,2023,4,False,70.4,5,True,5.35,50.6,1,stable,11,37.0,5,49.0,0,applied,12.3,1
+d91e7382-222d-46ac-a8f6-926eb53c2ba3,24BEEC338,Kiran Desai,kiran.desai338@ldrphackathon.edu.in,Electronics & Communication,2024,3,True,94.0,0,False,7.32,85.6,0,stable,3,13.5,8,0.0,0,none,19.0,0
+7810c256-fb97-40fe-913d-e6be3012d7d5,23BECE339,Diya Gohil,diya.gohil339@ldrphackathon.edu.in,Computer Engineering,2023,3,False,95.0,2,False,9.4,76.2,0,improving,2,4.9,18,0.0,0,active,18.8,0
+d3aa25a3-8983-44ce-bf4e-e21df6decf66,23BEIT340,Kabir Kumar,kabir.kumar340@ldrphackathon.edu.in,Information Technology,2023,3,False,88.1,1,False,7.39,84.2,0,improving,1,14.4,10,0.0,0,none,10.6,0
+0e0aee94-b32f-413d-83cf-9a1fbd66e84a,22BEEC341,Swati Shah,swati.shah341@ldrphackathon.edu.in,Electronics & Communication,2022,4,False,92.2,2,False,8.54,78.0,0,declining,2,13.5,9,0.0,0,active,17.4,0
+d3c97792-916e-45b8-885b-8b174cb25852,24BEME342,Pranav Sharma,pranav.sharma342@ldrphackathon.edu.in,Mechanical Engineering,2024,5,False,74.0,3,False,5.57,63.7,3,stable,4,29.6,2,67.0,1,active,27.9,0
+0fd92c47-bd0a-4a38-b07a-fbb4d56e1ce8,25BEEC343,Dev Desai,dev.desai343@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,70.4,6,False,6.25,62.5,2,stable,6,42.1,7,36.1,1,applied,25.0,0
+756f0d90-41e8-47b5-92bb-3fcd6aa59211,22BEIT344,Harsh Gupta,harsh.gupta344@ldrphackathon.edu.in,Information Technology,2022,3,False,93.6,2,False,9.16,78.3,0,improving,1,3.9,16,0.0,0,none,5.6,0
+d2f19f6d-c4ec-46a4-860d-838f88b4655c,25BECE345,Sakshi Gohil,sakshi.gohil345@ldrphackathon.edu.in,Computer Engineering,2025,2,True,91.3,2,False,7.33,82.0,0,improving,1,0.7,19,0.0,0,none,4.7,0
+4b8c0c9e-6144-4601-b8b2-2c5595a265fc,22BECE346,Aarav Vora,aarav.vora346@ldrphackathon.edu.in,Computer Engineering,2022,3,False,95.0,1,False,8.96,75.0,0,stable,2,4.3,21,0.0,0,none,4.3,0
+85ffbfe9-de87-40dd-9459-64d243220e0b,23BECL347,Pooja Modi,pooja.modi347@ldrphackathon.edu.in,Civil Engineering,2023,3,False,64.0,4,False,6.11,65.9,1,declining,14,42.7,2,30.5,0,active,34.3,0
+7e8b1bab-c83b-4b9e-9586-368f7ab6b65d,25BECE348,Tanvi Modi,tanvi.modi348@ldrphackathon.edu.in,Computer Engineering,2025,3,True,79.1,0,False,8.02,85.8,0,stable,0,0.1,22,0.0,0,none,7.4,0
+549a783d-8550-4513-bbd7-8b404ce8566d,23BEEC349,Kiran Shah,kiran.shah349@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,97.1,1,False,7.93,83.8,0,improving,0,4.7,10,0.0,0,none,17.7,0
+790a9fe3-0b1e-4f58-80e5-fef483d18f53,25BEEC350,Pooja Kumar,pooja.kumar350@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,66.4,3,True,6.37,48.5,2,improving,14,42.3,5,32.4,0,applied,14.2,1
+b7fc14cc-f630-443f-bcd8-5e1a33d91996,23BEEC351,Varun Vyas,varun.vyas351@ldrphackathon.edu.in,Electronics & Communication,2023,1,False,42.7,12,True,3.07,40.2,6,declining,23,54.7,2,6.3,3,applied,35.3,1
+f1edc631-8a4f-45f3-8e85-881700fdeb26,23BECL352,Siddharth Patel,siddharth.patel352@ldrphackathon.edu.in,Civil Engineering,2023,3,False,63.1,5,False,5.05,60.7,2,stable,10,33.1,2,67.7,0,applied,10.2,0
+48d1d957-9144-4945-89c2-89b10719c547,25BEME353,Nikhil Zala,nikhil.zala353@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,50.7,11,True,3.11,44.2,7,stable,21,66.2,0,26.0,5,none,31.0,1
+5bfb5b31-4b9d-433e-bae9-660f1976d053,22BEME354,Aditi Joshi,aditi.joshi354@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,72.5,3,True,6.44,61.9,2,improving,14,41.1,4,59.9,2,none,13.4,0
+f7dbe16a-2c2f-403c-9957-e7b860cd7a35,25BEME355,Nikhil Gohil,nikhil.gohil355@ldrphackathon.edu.in,Mechanical Engineering,2025,3,True,67.2,3,True,5.17,56.8,2,improving,14,27.8,7,62.1,1,none,25.0,0
+4ad34a73-e1ee-4959-8772-9188d5a8a1db,25BEEC356,Tanvi Sharma,tanvi.sharma356@ldrphackathon.edu.in,Electronics & Communication,2025,5,False,35.8,8,False,3.83,35.9,7,declining,13,75.7,3,14.5,1,applied,43.8,1
+7fcd921f-469e-40d0-b8ea-fb062de32ec9,24BEEC357,Siddharth Sharma,siddharth.sharma357@ldrphackathon.edu.in,Electronics & Communication,2024,4,True,87.5,0,False,7.22,80.8,0,stable,2,8.8,20,0.0,0,none,13.2,0
+25688778-4a1c-4bd7-b10c-d8c2bc7c62e5,23BECE358,Ishaan Sharma,ishaan.sharma358@ldrphackathon.edu.in,Computer Engineering,2023,3,False,80.2,2,False,8.13,70.3,1,stable,3,10.4,21,100.0,0,none,13.1,0
+c9cccb4b-f50f-4c00-8615-ba3b3a34dc14,25BEEC359,Pranav Sharma,pranav.sharma359@ldrphackathon.edu.in,Electronics & Communication,2025,1,True,56.5,7,False,3.95,24.1,4,declining,38,81.3,1,3.0,5,none,34.0,1
+bde5db07-36eb-45c7-a816-7470f32b55a5,23BECE360,Utkarsh Pandya,utkarsh.pandya360@ldrphackathon.edu.in,Computer Engineering,2023,3,False,82.1,2,False,8.12,78.7,0,improving,3,14.7,21,0.0,0,none,2.7,0
+a6a82acb-26ce-48e4-95b5-199b921f237a,25BECL361,Kavya Vora,kavya.vora361@ldrphackathon.edu.in,Civil Engineering,2025,1,True,66.4,2,True,5.75,55.9,3,stable,14,32.1,7,49.6,1,active,27.6,0
+53264f8c-8047-4953-bf98-a557e1a9d84f,23BEME362,Abhishek Gupta,abhishek.gupta362@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,95.5,2,False,7.44,77.6,0,stable,3,12.5,17,0.0,0,none,16.4,0
+9dccf0b5-33f7-46c1-964c-cb8701eca5f9,23BECL363,Pooja Vora,pooja.vora363@ldrphackathon.edu.in,Civil Engineering,2023,3,False,38.0,13,True,5.06,33.8,6,declining,29,52.4,0,12.6,4,delayed,42.1,1
+d0c69d28-a4cb-4ecf-aee7-89b43a81a3a6,22BECL364,Bhavya Trivedi,bhavya.trivedi364@ldrphackathon.edu.in,Civil Engineering,2022,3,False,38.7,8,False,4.65,41.6,5,declining,40,57.6,0,24.7,5,delayed,53.5,1
+23630fb0-b4db-41b5-9016-3bf485b15340,22BEIT365,Kiran Shah,kiran.shah365@ldrphackathon.edu.in,Information Technology,2022,3,False,38.2,9,True,4.5,41.3,5,declining,39,55.0,2,11.7,3,none,48.9,1
+25b7a0f7-0ad8-4d76-8f13-aee469f25963,22BEME366,Manish Pandya,manish.pandya366@ldrphackathon.edu.in,Mechanical Engineering,2022,2,True,43.2,10,True,3.16,41.1,4,declining,19,56.9,3,14.5,5,delayed,53.1,1
+c1de052c-c773-43b8-9af2-10681467f834,22BEEC367,Utkarsh Mehta,utkarsh.mehta367@ldrphackathon.edu.in,Electronics & Communication,2022,4,False,79.4,1,False,9.65,74.3,0,improving,0,9.9,10,0.0,0,active,19.6,0
+c331e6ed-f0c2-454c-99ef-88e8340b5191,24BECL368,Sneha Raval,sneha.raval368@ldrphackathon.edu.in,Civil Engineering,2024,4,False,92.8,1,False,7.12,77.3,0,improving,1,10.5,20,0.0,0,active,18.0,0
+f066b6a7-3b59-40ce-8a22-e20f9212802d,25BECL369,Rhea Solanki,rhea.solanki369@ldrphackathon.edu.in,Civil Engineering,2025,3,False,62.5,4,True,6.33,47.9,3,improving,8,27.5,6,54.8,1,none,12.3,1
+cad70896-ce70-45bc-9d86-afd87ba3907a,24BECL370,Manish Singh,manish.singh370@ldrphackathon.edu.in,Civil Engineering,2024,3,False,33.8,9,True,3.65,21.3,7,declining,15,72.4,0,15.9,3,applied,54.6,1
+9792af89-fc2a-480d-8b55-87aa5402c76e,23BECL371,Rhea Singh,rhea.singh371@ldrphackathon.edu.in,Civil Engineering,2023,2,True,88.7,0,False,8.44,75.0,0,stable,3,1.5,19,0.0,0,none,3.5,0
+440cc26e-63fd-4f5f-b54b-211b3a8dae2d,25BECE372,Kabir Chauhan,kabir.chauhan372@ldrphackathon.edu.in,Computer Engineering,2025,1,False,88.6,1,False,8.62,86.5,0,declining,3,11.0,19,0.0,0,active,4.6,0
+6ae2f47a-7622-40d1-8fdb-a57ea72f6ac4,23BEME373,Abhishek Bhatt,abhishek.bhatt373@ldrphackathon.edu.in,Mechanical Engineering,2023,1,True,62.5,3,False,6.66,47.7,2,improving,5,24.2,6,43.0,1,applied,18.0,0
+1a56ea97-5087-4a24-a238-c44df5a8d312,24BEEC374,Zoya Patel,zoya.patel374@ldrphackathon.edu.in,Electronics & Communication,2024,4,True,79.0,1,False,7.66,91.3,0,improving,0,8.2,8,0.0,0,active,9.5,0
+5f46ad0b-e475-4975-bc73-c1b876526be5,25BECL375,Rahul Raval,rahul.raval375@ldrphackathon.edu.in,Civil Engineering,2025,3,False,93.6,2,False,9.08,87.3,0,improving,2,1.3,19,0.0,0,none,6.2,0
+01a2d761-2048-4b17-9bfc-9df6166393a9,22BECL376,Utkarsh Modi,utkarsh.modi376@ldrphackathon.edu.in,Civil Engineering,2022,2,True,92.5,2,False,9.11,78.0,0,stable,0,2.9,7,0.0,0,active,15.5,0
+a67ee526-9a62-4058-b4c2-4e2491add54f,22BEIT377,Deepak Desai,deepak.desai377@ldrphackathon.edu.in,Information Technology,2022,5,False,73.6,6,True,6.09,54.2,3,declining,4,31.9,3,48.7,1,active,14.9,1
+dd8aafd2-ec21-4470-bf82-074a43bd6f51,23BEIT378,Pooja Mehta,pooja.mehta378@ldrphackathon.edu.in,Information Technology,2023,2,True,60.6,14,True,5.11,25.1,7,declining,21,69.5,2,5.0,4,delayed,30.0,1
+f41d957a-103a-438b-9b14-8c4322f74f5a,22BEIT379,Jiya Gupta,jiya.gupta379@ldrphackathon.edu.in,Information Technology,2022,4,False,72.5,5,False,5.11,55.7,2,stable,11,21.0,7,40.5,0,active,23.0,0
+4a970a2e-87b8-4442-ab18-4b60c3415c9e,23BEIT380,Kiran Solanki,kiran.solanki380@ldrphackathon.edu.in,Information Technology,2023,4,False,63.2,6,True,5.67,67.7,1,stable,12,53.3,6,50.3,0,active,34.0,0
+e22fa25a-5079-4ce4-bd74-272c0d3c5215,22BECE381,Aryan Pandya,aryan.pandya381@ldrphackathon.edu.in,Computer Engineering,2022,2,False,85.8,1,False,7.65,91.9,0,improving,1,11.1,8,0.0,0,none,3.6,0
+8c66d48a-279c-47de-b976-18ac41915306,24BECE382,Tanvi Joshi,tanvi.joshi382@ldrphackathon.edu.in,Computer Engineering,2024,3,False,71.5,4,False,5.81,50.7,3,improving,9,27.4,6,44.8,0,none,32.9,0
+39a5c6fb-c804-4614-8888-888ace320e8a,22BEIT383,Ishaan Vyas,ishaan.vyas383@ldrphackathon.edu.in,Information Technology,2022,3,False,67.5,2,False,6.17,57.4,3,improving,14,35.6,2,45.9,1,none,17.7,1
+18a3332a-f0e0-400c-ab7f-7f4285d13898,22BEIT384,Varun Panchal,varun.panchal384@ldrphackathon.edu.in,Information Technology,2022,5,False,62.3,4,False,5.64,47.1,3,stable,8,48.3,3,40.5,1,active,9.0,0
+c4dcae76-410a-42e9-ba1e-ea8397804731,23BECL385,Aarav Joshi,aarav.joshi385@ldrphackathon.edu.in,Civil Engineering,2023,5,False,40.3,12,True,3.27,40.7,7,declining,31,78.3,0,20.6,2,none,20.1,0
+57c5b16a-af49-4051-9dc0-6916bde59872,24BECE386,Jiya Doshi,jiya.doshi386@ldrphackathon.edu.in,Computer Engineering,2024,1,False,96.1,0,False,8.77,94.5,0,improving,2,6.5,19,0.0,0,none,4.2,0
+f23f4279-9c11-4e7c-b03d-308c06680a34,24BEME387,Aishwarya Shah,aishwarya.shah387@ldrphackathon.edu.in,Mechanical Engineering,2024,4,False,67.9,5,True,5.35,46.9,2,stable,4,54.7,3,74.0,1,applied,32.8,1
+1043f5a3-ebac-48c5-bb53-4442c3f7bc2a,24BEEC388,Bhavya Solanki,bhavya.solanki388@ldrphackathon.edu.in,Electronics & Communication,2024,3,True,62.3,4,False,5.19,50.5,1,declining,4,48.8,6,65.7,0,none,24.7,0
+b234ac95-bf2f-4b4e-a4d3-ba13d135d4eb,22BEME389,Chirag Shah,chirag.shah389@ldrphackathon.edu.in,Mechanical Engineering,2022,5,False,92.2,0,False,9.19,71.4,1,stable,3,1.0,7,100.0,0,active,7.3,0
+4b64ae6f-786a-497b-bb77-cc78ac86e793,25BEIT390,Kavya Zala,kavya.zala390@ldrphackathon.edu.in,Information Technology,2025,4,False,68.5,5,False,5.18,60.0,3,stable,4,35.9,4,56.5,0,applied,8.3,0
+b8526134-6c55-490d-a4a6-bb4dca34d9d7,23BECL391,Meera Mehta,meera.mehta391@ldrphackathon.edu.in,Civil Engineering,2023,3,False,72.1,5,True,6.43,46.4,1,declining,10,38.0,7,63.9,1,none,31.9,0
+56c0ea55-c036-45e4-99dc-d2da46828a1c,25BECE392,Pranav Zala,pranav.zala392@ldrphackathon.edu.in,Computer Engineering,2025,2,False,88.6,2,False,7.25,83.2,0,stable,0,6.3,12,0.0,0,active,13.5,0
+bc85aed0-681e-4aa6-b81e-00781e5c4163,24BEIT393,Jiya Doshi,jiya.doshi393@ldrphackathon.edu.in,Information Technology,2024,3,False,71.7,6,False,6.11,54.6,2,declining,11,50.7,2,52.3,0,none,14.0,1
+1098e963-2ab3-471f-beff-769bed77efe5,23BECL394,Manish Pandya,manish.pandya394@ldrphackathon.edu.in,Civil Engineering,2023,3,False,72.4,3,True,5.65,46.7,1,declining,5,25.0,5,38.7,1,applied,34.3,1
+1664880b-4bde-4ff9-83c1-4397f3307efb,23BEEC395,Kavya Kumar,kavya.kumar395@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,81.7,0,False,7.78,72.6,0,stable,1,5.7,9,0.0,0,none,18.9,0
+555b3986-7d68-41fe-943c-4373f86e2015,24BECE396,Rohan Doshi,rohan.doshi396@ldrphackathon.edu.in,Computer Engineering,2024,2,False,79.3,0,False,7.44,74.9,0,improving,2,4.8,19,0.0,0,active,18.6,0
+0aa5ca49-0449-480d-b2ef-3dfc3fde54c6,23BECL397,Deepak Singh,deepak.singh397@ldrphackathon.edu.in,Civil Engineering,2023,4,False,55.9,6,False,4.93,25.9,7,declining,27,89.5,0,5.9,1,applied,45.0,1
+50b8dd5a-4302-4303-965c-ef5a56d080cb,25BECL398,Ishaan Trivedi,ishaan.trivedi398@ldrphackathon.edu.in,Civil Engineering,2025,3,False,75.4,5,True,6.15,63.2,2,stable,7,27.7,3,50.3,0,active,13.9,0
+85f5b676-c490-4baf-9699-bfa5e027a4dd,23BEME399,Rohan Kumar,rohan.kumar399@ldrphackathon.edu.in,Mechanical Engineering,2023,3,True,45.3,9,True,3.92,37.4,3,declining,26,71.6,2,28.2,4,delayed,30.3,1
+93b1f6d1-ef95-472d-99b7-6428a685c117,24BECE400,Bhavya Panchal,bhavya.panchal400@ldrphackathon.edu.in,Computer Engineering,2024,5,False,89.2,0,False,9.51,72.6,0,improving,0,8.2,16,0.0,0,active,14.2,0
+8344caf8-c9c3-4d7b-8a5c-b8708ec220f4,23BEEC401,Swati Mehta,swati.mehta401@ldrphackathon.edu.in,Electronics & Communication,2023,5,False,96.7,0,False,7.83,79.0,0,declining,3,12.3,6,0.0,0,none,13.8,0
+fce451bc-08ae-4482-b0ee-7ade78d9af79,25BECE402,Kavya Gupta,kavya.gupta402@ldrphackathon.edu.in,Computer Engineering,2025,3,False,70.2,6,False,6.47,52.8,3,declining,7,35.0,7,48.8,1,active,31.0,1
+d298c95a-bc0f-4c10-bfde-a024e99b6bc7,23BECE403,Pranav Modi,pranav.modi403@ldrphackathon.edu.in,Computer Engineering,2023,1,False,67.9,5,False,5.97,52.5,3,declining,4,52.3,3,74.0,2,none,25.0,0
+68ecb8d2-dcd3-4261-9a7c-92fe20ab94d8,25BECL404,Sakshi Joshi,sakshi.joshi404@ldrphackathon.edu.in,Civil Engineering,2025,5,True,68.6,4,False,6.15,52.0,2,declining,14,39.4,2,67.2,1,applied,13.0,1
+38c95dcf-493e-4b8b-ac16-ac35e4de8ad5,24BEME405,Kabir Gupta,kabir.gupta405@ldrphackathon.edu.in,Mechanical Engineering,2024,2,True,67.2,2,True,5.7,67.8,2,declining,10,36.7,2,47.5,1,applied,31.5,0
+27dbfdac-6702-4330-a59b-65a1059ee3ef,23BEME406,Swati Gohil,swati.gohil406@ldrphackathon.edu.in,Mechanical Engineering,2023,5,False,92.0,1,False,9.68,81.6,0,stable,1,7.9,21,0.0,0,none,10.3,1
+45ab2c50-b27e-4c99-8f6b-98b082100f77,24BEIT407,Varun Panchal,varun.panchal407@ldrphackathon.edu.in,Information Technology,2024,3,False,70.6,3,True,6.62,61.9,1,stable,14,26.4,6,34.3,0,applied,31.9,1
+b23ca253-874d-4b08-8cb4-87d7638c7dac,24BECL408,Bhavya Vora,bhavya.vora408@ldrphackathon.edu.in,Civil Engineering,2024,3,False,86.4,2,False,8.06,89.6,0,improving,2,6.2,11,0.0,0,none,5.7,0
+3f9e17e0-e04e-4be2-a8e5-9d98d975e969,22BEIT409,Varun Raval,varun.raval409@ldrphackathon.edu.in,Information Technology,2022,2,False,86.1,0,False,8.94,73.5,0,stable,3,7.3,8,0.0,0,active,11.9,0
+aa7c31ca-9a69-4a50-a851-6138de80488e,23BEME410,Yash Kumar,yash.kumar410@ldrphackathon.edu.in,Mechanical Engineering,2023,4,False,35.0,8,True,3.2,38.8,6,declining,20,57.7,2,6.2,2,none,50.7,1
+cf0e57c1-05c8-4891-83d5-2848a347df2f,22BEME411,Aishwarya Solanki,aishwarya.solanki411@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,52.7,11,True,2.92,30.6,3,declining,19,68.7,1,7.0,2,delayed,16.1,1
+a6eb1c8c-0cd1-419d-9f1a-691387015956,22BECE412,Kavya Verma,kavya.verma412@ldrphackathon.edu.in,Computer Engineering,2022,4,False,37.0,10,True,3.57,37.6,5,declining,29,69.8,3,4.2,0,none,29.3,1
+b2469cd1-2fb5-426e-a8d8-540e8dd3c224,24BEME413,Aarav Raval,aarav.raval413@ldrphackathon.edu.in,Mechanical Engineering,2024,2,True,56.5,14,True,2.96,26.1,3,declining,31,75.0,0,24.9,3,delayed,53.4,1
+be17ac91-7f6c-4016-a62f-1ee991cd71e5,23BEME414,Rahul Desai,rahul.desai414@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,73.9,5,True,6.1,58.5,1,declining,14,46.0,6,56.4,0,applied,8.6,0
+8b0af5fe-c3ee-4671-a51a-96e492a2fff5,24BEIT415,Manish Modi,manish.modi415@ldrphackathon.edu.in,Information Technology,2024,3,False,36.1,11,True,3.7,38.0,4,declining,35,79.9,3,25.9,4,none,26.1,1
+47071504-d6d7-4812-b95e-d36f802db181,25BEIT416,Pooja Patel,pooja.patel416@ldrphackathon.edu.in,Information Technology,2025,2,False,64.9,2,False,6.78,63.4,3,stable,7,41.3,5,53.5,1,active,25.0,1
+4afc36cb-7687-4373-a876-6e93b0dfdb79,22BEME417,Jiya Shah,jiya.shah417@ldrphackathon.edu.in,Mechanical Engineering,2022,3,True,63.3,6,False,5.43,46.8,1,stable,8,25.7,3,41.0,0,none,14.7,1
+e3e4c61b-2e2c-4371-9074-db42a7a0a3ad,23BEME418,Nikhil Pandya,nikhil.pandya418@ldrphackathon.edu.in,Mechanical Engineering,2023,1,False,64.3,5,True,6.32,62.5,3,stable,11,20.7,5,49.2,1,active,24.1,1
+afb13abd-eec8-4f8a-9368-34a7e06eedb6,24BECE419,Sakshi Chauhan,sakshi.chauhan419@ldrphackathon.edu.in,Computer Engineering,2024,2,False,70.5,2,True,5.84,48.6,3,declining,4,50.2,7,62.6,2,active,33.0,0
+a66509d5-80fa-4ac0-83cd-e1bae8b8283f,25BEEC420,Zoya Singh,zoya.singh420@ldrphackathon.edu.in,Electronics & Communication,2025,3,False,62.5,2,True,5.29,62.5,3,improving,15,32.2,7,52.0,1,none,9.6,0
+07c514b1-2194-4b43-9177-f82af787f0d7,23BEME421,Manish Pandya,manish.pandya421@ldrphackathon.edu.in,Mechanical Engineering,2023,1,False,91.9,2,False,7.48,85.7,0,stable,1,3.8,11,0.0,0,active,4.1,0
+700fa66e-8087-4127-b0e7-1a68f79dbd3c,25BEME422,Siddharth Sharma,siddharth.sharma422@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,73.6,4,False,6.74,60.1,3,declining,8,45.7,7,69.1,0,none,23.5,0
+abb1702b-5580-45a2-b0cb-7e2ca09bb94b,24BECE423,Kabir Modi,kabir.modi423@ldrphackathon.edu.in,Computer Engineering,2024,2,False,37.1,11,True,4.66,31.7,3,declining,21,86.7,1,6.2,3,applied,20.4,1
+08850f1d-cb2b-442b-9862-f86c9db2ca3c,22BECL424,Utkarsh Gohil,utkarsh.gohil424@ldrphackathon.edu.in,Civil Engineering,2022,4,False,37.5,7,True,3.86,45.6,6,declining,32,58.3,2,3.0,0,delayed,17.6,1
+a3a8cda5-ff59-4fbe-8609-8ca06ce5b9ce,25BECE425,Zoya Doshi,zoya.doshi425@ldrphackathon.edu.in,Computer Engineering,2025,4,True,75.4,6,False,5.17,57.0,1,declining,13,38.2,4,71.9,1,active,24.3,0
+3874bc0f-faa7-448a-a1ad-bb707d74155c,24BEEC426,Manish Panchal,manish.panchal426@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,42.7,9,False,3.9,39.6,3,declining,40,96.3,0,21.1,4,applied,45.1,1
+7a68cf78-4c0e-4fa4-b401-ce1d43667360,25BEME427,Abhishek Vyas,abhishek.vyas427@ldrphackathon.edu.in,Mechanical Engineering,2025,3,True,97.3,1,False,8.04,71.2,1,stable,2,10.2,13,100.0,0,none,9.2,0
+ea424aea-4b8a-42a0-ae0a-74d5528a87bd,24BEIT428,Tanvi Pandya,tanvi.pandya428@ldrphackathon.edu.in,Information Technology,2024,5,False,93.1,1,False,8.95,92.6,0,stable,0,1.9,8,0.0,0,none,17.0,0
+c88f85ae-5282-41b3-8381-6bbdda09cb12,23BEME429,Utkarsh Verma,utkarsh.verma429@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,64.4,2,True,5.05,66.4,3,declining,10,46.8,3,62.4,1,none,11.3,1
+3ca28671-d9d7-4512-a9a8-268fdf231316,25BECL430,Chirag Vora,chirag.vora430@ldrphackathon.edu.in,Civil Engineering,2025,2,True,93.7,2,False,7.99,93.7,1,stable,3,9.8,19,100.0,0,active,6.0,0
+83923035-ed09-4641-bcb1-c431a3515441,22BEIT431,Chirag Trivedi,chirag.trivedi431@ldrphackathon.edu.in,Information Technology,2022,3,False,80.4,1,False,7.91,79.9,0,stable,2,0.9,12,0.0,0,none,19.6,0
+b7aadb14-0c63-471e-8b9c-9912833751bc,23BEEC432,Aishwarya Doshi,aishwarya.doshi432@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,69.5,5,True,6.51,56.5,2,stable,13,29.9,7,59.9,0,none,16.6,0
+741b0f33-79c8-4b95-8465-bc82e244ad3a,24BEIT433,Meera Pandya,meera.pandya433@ldrphackathon.edu.in,Information Technology,2024,3,False,75.5,2,False,5.27,61.5,2,stable,7,44.5,2,71.5,0,active,27.6,1
+fd705cf4-eb84-4812-9e63-36278b74669f,22BECE434,Kiran Raval,kiran.raval434@ldrphackathon.edu.in,Computer Engineering,2022,2,False,93.5,1,False,8.99,77.3,1,stable,3,1.5,16,100.0,0,active,17.3,0
+32f934fa-cce9-441d-90ed-a952fe688377,23BEME435,Meera Mehta,meera.mehta435@ldrphackathon.edu.in,Mechanical Engineering,2023,3,False,82.3,2,False,8.79,79.4,0,stable,0,10.2,10,0.0,0,none,19.1,0
+bfed43d3-06c7-475f-8dc2-c917a87ebb7e,22BECE436,Dev Panchal,dev.panchal436@ldrphackathon.edu.in,Computer Engineering,2022,5,False,61.4,14,True,5.13,37.6,6,declining,13,55.9,3,17.1,2,applied,53.2,1
+76edb2e1-02d5-401a-96e6-2f00a766a2e1,22BEME437,Varun Solanki,varun.solanki437@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,63.7,2,True,6.2,56.7,3,declining,13,54.6,5,42.3,1,none,12.9,0
+bd3ba916-a348-4b45-8cf4-ee3e53a902c3,24BEME438,Meera Mehta,meera.mehta438@ldrphackathon.edu.in,Mechanical Engineering,2024,1,True,95.7,2,False,9.21,70.5,0,improving,3,1.0,9,0.0,0,active,19.4,0
+ec09fc5e-629b-4208-b2fc-ad2db0ccf396,23BECE439,Aarav Parmar,aarav.parmar439@ldrphackathon.edu.in,Computer Engineering,2023,3,False,49.3,14,True,3.42,41.1,7,declining,15,75.3,2,33.8,3,delayed,54.1,1
+136aac33-4f98-4ed0-86fd-f29157265811,24BECE440,Ananya Bhatt,ananya.bhatt440@ldrphackathon.edu.in,Computer Engineering,2024,5,False,80.9,1,False,8.46,95.6,0,improving,1,10.3,7,0.0,0,active,2.7,0
+4cd56916-806b-4795-9558-ca26760905ae,23BECE441,Swati Parmar,swati.parmar441@ldrphackathon.edu.in,Computer Engineering,2023,2,False,72.2,5,True,5.47,59.9,2,declining,11,22.9,4,60.4,1,none,13.5,0
+43245354-2f9c-4e3a-8ad0-052c1a0b21b3,23BEEC442,Rohan Gohil,rohan.gohil442@ldrphackathon.edu.in,Electronics & Communication,2023,3,False,86.6,0,False,9.15,79.9,0,declining,1,1.2,9,0.0,0,active,14.3,0
+61ab727e-1a2c-4244-8d7f-fdeaf4582292,22BEEC443,Rohan Trivedi,rohan.trivedi443@ldrphackathon.edu.in,Electronics & Communication,2022,4,True,83.6,0,False,9.62,79.8,0,improving,0,2.6,15,0.0,0,none,3.7,0
+6a7ea860-dda4-456f-b52f-6cb49702aa13,24BECL444,Kiran Kumar,kiran.kumar444@ldrphackathon.edu.in,Civil Engineering,2024,3,False,60.4,10,True,4.12,44.7,7,declining,30,56.4,0,24.0,3,applied,20.1,1
+25cffc30-c9fb-4496-981b-2e50aca75561,22BEEC445,Rohan Vora,rohan.vora445@ldrphackathon.edu.in,Electronics & Communication,2022,4,False,68.4,5,False,5.9,51.3,2,stable,15,50.8,3,43.7,0,active,19.0,0
+d488df41-3d9a-448a-9b0c-eb7529effa21,22BEIT446,Bhavya Modi,bhavya.modi446@ldrphackathon.edu.in,Information Technology,2022,2,True,33.7,8,True,4.74,20.3,6,stable,33,75.4,1,16.8,2,delayed,15.6,1
+b223866f-7e68-4fa9-8b1b-d0a998a10fa4,25BEIT447,Deepak Modi,deepak.modi447@ldrphackathon.edu.in,Information Technology,2025,2,True,97.8,2,False,9.09,93.5,0,improving,2,12.6,22,0.0,0,none,19.1,0
+8999930a-4ce7-45c2-8848-b526f7b65cf2,23BEME448,Rohan Verma,rohan.verma448@ldrphackathon.edu.in,Mechanical Engineering,2023,2,True,95.4,0,False,8.36,76.9,0,improving,3,3.3,15,0.0,0,active,18.8,0
+e53cfdc0-670c-405c-906e-bf253ec47b3d,22BEME449,Rhea Patel,rhea.patel449@ldrphackathon.edu.in,Mechanical Engineering,2022,3,False,62.1,3,True,5.18,56.3,1,declining,12,51.4,5,35.6,1,applied,12.2,0
+06662020-e491-4c0a-ad97-7b9eaee1a38a,25BECE450,Samarth Panchal,samarth.panchal450@ldrphackathon.edu.in,Computer Engineering,2025,2,False,89.0,1,False,8.24,91.8,0,improving,2,11.2,6,0.0,0,none,17.9,0
+d188c77d-2222-4b2f-8704-fa944dc22e48,23BEIT451,Pooja Shah,pooja.shah451@ldrphackathon.edu.in,Information Technology,2023,1,False,96.5,0,False,9.57,95.0,0,declining,0,6.3,21,0.0,0,active,7.8,0
+2cc0a03c-5d94-440f-8c75-5a5a21bf71b9,25BEME452,Esha Verma,esha.verma452@ldrphackathon.edu.in,Mechanical Engineering,2025,5,False,42.3,4,False,2.92,43.2,4,declining,31,86.9,3,16.8,1,delayed,18.3,1
+2f3c917b-54eb-4ffb-b986-def8be3d12a7,23BECL453,Abhishek Desai,abhishek.desai453@ldrphackathon.edu.in,Civil Engineering,2023,2,True,98.4,0,False,8.22,82.3,0,stable,0,10.5,22,0.0,0,active,5.4,0
+a78fad2e-ebe6-4fb8-90f7-33e37cdc2031,23BECE454,Diya Mehta,diya.mehta454@ldrphackathon.edu.in,Computer Engineering,2023,3,False,36.4,4,True,4.87,30.6,3,declining,34,81.7,1,7.8,5,delayed,17.5,1
+d00a7e71-33fa-47d9-a08e-f4807294ca04,24BEIT455,Diya Kumar,diya.kumar455@ldrphackathon.edu.in,Information Technology,2024,2,False,83.1,0,False,7.1,87.2,0,improving,2,7.1,9,0.0,0,none,5.3,0
+4148389a-5da3-49fa-acd8-cac70137983a,24BEEC456,Pranav Verma,pranav.verma456@ldrphackathon.edu.in,Electronics & Communication,2024,1,True,93.8,0,False,9.03,79.4,0,stable,2,3.6,14,0.0,0,active,12.5,0
+e5099a04-a71a-4ac5-88a3-7efbfdc83101,23BEIT457,Swati Verma,swati.verma457@ldrphackathon.edu.in,Information Technology,2023,1,True,45.4,5,True,4.29,28.4,7,declining,36,60.1,1,1.5,3,delayed,37.0,1
+4793f810-edd1-4978-9ce0-9bf621a879d3,24BECL458,Rohan Chauhan,rohan.chauhan458@ldrphackathon.edu.in,Civil Engineering,2024,3,True,68.8,6,False,6.42,48.8,3,declining,6,30.1,6,32.7,0,none,30.0,0
+cddd0c3d-3215-413e-be71-c70ea4fd7816,22BECL459,Harsh Chauhan,harsh.chauhan459@ldrphackathon.edu.in,Civil Engineering,2022,4,False,86.2,1,False,7.11,84.9,0,improving,0,13.2,22,0.0,0,none,11.1,0
+fb8d63e9-cc0b-42ec-a133-300827205bb5,24BEEC460,Kavya Singh,kavya.singh460@ldrphackathon.edu.in,Electronics & Communication,2024,3,False,33.4,7,True,5.06,27.8,4,declining,39,89.5,1,34.6,3,applied,19.6,1
+14ee9f79-0956-429e-a07f-242acf7fd911,24BECL461,Priya Sharma,priya.sharma461@ldrphackathon.edu.in,Civil Engineering,2024,5,False,63.9,6,True,6.13,45.2,1,declining,15,53.8,3,41.5,0,none,25.7,0
+23187b4a-6a94-482b-86d3-7458820b75df,22BECL462,Sakshi Solanki,sakshi.solanki462@ldrphackathon.edu.in,Civil Engineering,2022,2,True,82.5,1,False,8.74,92.3,0,improving,3,3.5,19,0.0,0,none,4.7,0
+2be3e2f1-1bf1-4b46-9ea0-4ac76e7b4e52,23BEME463,Varun Desai,varun.desai463@ldrphackathon.edu.in,Mechanical Engineering,2023,4,False,97.3,0,False,7.15,74.2,0,improving,3,10.3,12,0.0,0,active,4.6,0
+3666fa81-ba80-44d2-b925-23a6f7c31c1c,25BEME464,Dev Modi,dev.modi464@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,90.4,1,False,7.39,70.4,0,stable,0,2.0,8,0.0,0,none,4.6,0
+0aaac11f-3f70-4cdb-9544-864853954f61,22BEIT465,Dev Parmar,dev.parmar465@ldrphackathon.edu.in,Information Technology,2022,3,False,82.1,1,False,9.42,91.2,0,improving,3,2.3,7,0.0,0,none,13.3,0
+3915470b-0135-45cd-9856-7ba46bcd71ba,22BEIT466,Deepak Singh,deepak.singh466@ldrphackathon.edu.in,Information Technology,2022,1,False,59.4,4,True,3.15,38.4,6,declining,40,84.2,0,17.2,2,none,19.1,0
+38b9b814-489e-4457-90dd-594543369a4d,22BEEC467,Vivek Trivedi,vivek.trivedi467@ldrphackathon.edu.in,Electronics & Communication,2022,1,True,90.4,0,False,7.97,74.7,0,improving,2,9.4,15,0.0,0,none,17.8,0
+013b35b3-78fe-489f-8c53-b29c26c61bd4,24BEME468,Neha Vora,neha.vora468@ldrphackathon.edu.in,Mechanical Engineering,2024,4,False,98.1,2,False,7.48,81.6,0,stable,3,12.2,9,0.0,0,none,19.3,0
+c93942d8-7482-4766-9161-cbf60accd618,24BEIT469,Esha Desai,esha.desai469@ldrphackathon.edu.in,Information Technology,2024,4,False,68.7,5,False,5.6,63.4,3,stable,7,33.4,6,52.4,1,none,22.5,1
+81d3a9bc-fc74-45e7-8b16-3ab89acb0df1,25BEIT470,Aishwarya Gohil,aishwarya.gohil470@ldrphackathon.edu.in,Information Technology,2025,4,False,63.2,4,True,5.65,55.9,1,declining,5,22.1,4,46.2,0,active,20.4,0
+6431dbd7-2131-4df6-b2e9-e9b26a36d194,25BECL471,Manish Joshi,manish.joshi471@ldrphackathon.edu.in,Civil Engineering,2025,4,True,60.9,6,True,4.47,31.9,3,declining,15,83.1,0,16.7,2,none,16.2,1
+195578ee-8e56-45cd-99e4-bb15deaeb21b,23BEIT472,Bhavya Patel,bhavya.patel472@ldrphackathon.edu.in,Information Technology,2023,3,False,37.5,6,False,3.93,40.2,5,declining,32,84.8,2,3.9,2,applied,16.3,1
+07c309d7-bd26-4f39-b19c-de57fe5fa1bb,23BECL473,Aarav Raval,aarav.raval473@ldrphackathon.edu.in,Civil Engineering,2023,4,False,89.4,1,False,8.4,88.4,0,improving,1,4.1,8,0.0,0,none,19.6,0
+130deab0-5d65-4ffd-b4bb-1d5cb834fe1f,25BECE474,Vivek Shah,vivek.shah474@ldrphackathon.edu.in,Computer Engineering,2025,2,True,98.0,2,False,9.22,82.2,0,improving,3,12.4,11,0.0,0,active,16.5,0
+8e730f8d-f73e-4246-aa51-8971e2400a67,24BECE475,Dev Verma,dev.verma475@ldrphackathon.edu.in,Computer Engineering,2024,1,False,40.5,12,True,4.23,41.2,4,declining,29,60.1,0,8.4,2,applied,37.6,1
+388cd90f-c50a-40a7-8612-ab2390eff54b,22BEME476,Aryan Trivedi,aryan.trivedi476@ldrphackathon.edu.in,Mechanical Engineering,2022,1,False,42.7,8,False,3.27,41.1,7,declining,16,85.1,0,11.6,2,applied,47.3,1
+f433e42e-6c40-4f3c-905f-a4eb6418ee32,25BECL477,Yash Gohil,yash.gohil477@ldrphackathon.edu.in,Civil Engineering,2025,4,True,52.5,5,False,5.09,26.5,3,declining,33,82.7,1,34.8,2,applied,54.7,1
+6912c1cd-0d31-4dcb-b9a9-e4c63d4cb60b,24BECL478,Utkarsh Mehta,utkarsh.mehta478@ldrphackathon.edu.in,Civil Engineering,2024,2,False,97.3,0,False,9.11,80.1,0,improving,0,14.4,21,0.0,0,active,16.5,0
+052b5d56-cd7f-482f-8767-02c7ecce279d,22BEEC479,Zoya Verma,zoya.verma479@ldrphackathon.edu.in,Electronics & Communication,2022,3,False,63.0,6,True,5.13,61.3,1,stable,11,54.2,5,59.3,0,applied,34.2,0
+4261c6ea-0200-4d14-ab19-01b545e10301,24BEEC480,Samarth Vyas,samarth.vyas480@ldrphackathon.edu.in,Electronics & Communication,2024,4,False,43.0,13,False,3.0,31.6,5,declining,40,93.8,0,21.7,2,none,44.6,1
+9e2da099-f38e-41a1-bcbc-0a5abbf5ce44,22BECL481,Gaurav Verma,gaurav.verma481@ldrphackathon.edu.in,Civil Engineering,2022,2,True,95.5,0,False,8.3,72.4,0,improving,3,1.6,11,0.0,0,active,18.5,0
+c6e0f3b2-b332-4e8f-aefe-e8abc9976db9,23BEME482,Samarth Trivedi,samarth.trivedi482@ldrphackathon.edu.in,Mechanical Engineering,2023,1,False,88.0,2,False,7.4,81.8,0,improving,3,2.2,12,0.0,0,none,12.2,0
+c1913d24-4922-47b8-847a-91ef6f5ac186,22BEME483,Rohan Vyas,rohan.vyas483@ldrphackathon.edu.in,Mechanical Engineering,2022,5,False,62.3,5,True,5.32,48.3,3,declining,5,30.4,7,50.3,1,none,13.8,0
+78846618-877a-427e-b879-c701a3f930a1,22BECE484,Chirag Vyas,chirag.vyas484@ldrphackathon.edu.in,Computer Engineering,2022,2,False,42.5,10,True,4.45,24.5,7,declining,23,95.6,3,28.8,3,none,43.9,1
+b94aeb44-42bc-4c1f-b5ce-d7f98e1d6b47,24BECE485,Priya Patel,priya.patel485@ldrphackathon.edu.in,Computer Engineering,2024,2,False,88.2,1,False,9.62,80.6,0,improving,0,14.8,10,0.0,0,none,13.5,0
+7ff2cf66-6e23-40ac-892f-5225e087945a,23BEIT486,Jiya Vyas,jiya.vyas486@ldrphackathon.edu.in,Information Technology,2023,3,False,82.4,0,False,9.63,85.0,0,improving,2,0.2,15,0.0,0,active,14.6,0
+9f82da41-27ec-4aae-ace3-b3d51943a761,25BEME487,Sneha Panchal,sneha.panchal487@ldrphackathon.edu.in,Mechanical Engineering,2025,2,False,93.7,0,False,8.29,79.7,0,improving,1,8.1,18,0.0,0,none,17.2,0
+57fcdd85-0309-41f4-9f3e-3eb80e30bfa1,24BEME488,Vivek Verma,vivek.verma488@ldrphackathon.edu.in,Mechanical Engineering,2024,5,False,51.5,13,False,3.99,41.0,3,stable,15,81.7,0,23.4,1,none,23.9,1
+dbca14cb-5653-48c9-bc1c-e3b751b13962,22BEME489,Jiya Pandya,jiya.pandya489@ldrphackathon.edu.in,Mechanical Engineering,2022,5,False,87.5,2,False,9.03,70.2,0,improving,1,7.6,14,0.0,0,none,7.5,0
+d89b6286-343f-4f4d-a8f3-00164b466ec5,23BEME490,Aarav Vyas,aarav.vyas490@ldrphackathon.edu.in,Mechanical Engineering,2023,1,True,43.2,12,False,3.56,24.8,7,declining,25,62.1,3,6.7,5,none,47.1,1
+06e36462-11db-4ffd-92be-4f9f7d0da8cd,25BECE491,Ishaan Raval,ishaan.raval491@ldrphackathon.edu.in,Computer Engineering,2025,5,False,63.4,3,False,6.04,54.0,3,stable,8,49.3,3,72.7,0,applied,10.5,0
+809fd97d-39fc-4e92-8dce-3e7cfa845e7a,23BECL492,Aditi Zala,aditi.zala492@ldrphackathon.edu.in,Civil Engineering,2023,3,False,43.5,6,False,3.25,38.3,5,declining,18,76.8,1,25.4,5,delayed,41.4,1
+ba5dbc1d-77a3-49d8-ac7c-90318bb91c49,22BECE493,Siddharth Verma,siddharth.verma493@ldrphackathon.edu.in,Computer Engineering,2022,1,True,40.5,6,True,4.83,45.6,6,declining,15,74.6,0,14.5,5,applied,18.1,1
+cd5bc330-f642-4c65-b780-334b4cf7269b,24BEME494,Utkarsh Desai,utkarsh.desai494@ldrphackathon.edu.in,Mechanical Engineering,2024,2,True,91.5,2,False,7.18,95.4,0,declining,3,14.9,6,0.0,0,active,11.4,0
+2083172e-5d4b-41b8-8034-c25c1fa8fbf6,23BEIT495,Swati Patel,swati.patel495@ldrphackathon.edu.in,Information Technology,2023,3,False,82.4,1,False,7.66,78.5,0,improving,1,4.0,21,0.0,0,active,19.2,0
+0c69a0a4-e0af-48b1-93b6-7727f6f23ff4,24BECL496,Varun Modi,varun.modi496@ldrphackathon.edu.in,Civil Engineering,2024,4,False,96.9,1,False,8.89,93.1,0,improving,3,1.5,15,0.0,0,active,16.3,0
+5cd27d10-1215-4daf-b474-d7cc0cac46ce,25BEME497,Utkarsh Vyas,utkarsh.vyas497@ldrphackathon.edu.in,Mechanical Engineering,2025,3,False,63.5,5,True,5.64,65.7,3,stable,11,25.9,2,73.1,1,none,19.1,0
+bbdec4eb-41b8-413a-8ae6-e156ebf5aca9,24BECL498,Samarth Patel,samarth.patel498@ldrphackathon.edu.in,Civil Engineering,2024,1,False,64.6,3,True,5.67,48.3,3,declining,4,31.2,2,62.3,1,active,23.3,0
+e530f529-f85d-4aa3-9e2e-3f56a8f85ccf,22BECE499,Sakshi Singh,sakshi.singh499@ldrphackathon.edu.in,Computer Engineering,2022,3,False,40.3,13,False,4.18,38.1,3,declining,25,65.9,2,6.9,2,delayed,34.9,0
+9c023893-4c24-459f-85a8-76949e741c2a,22BEME500,Diya Chauhan,diya.chauhan500@ldrphackathon.edu.in,Mechanical Engineering,2022,2,False,82.8,0,False,8.77,92.3,0,declining,3,4.3,18,0.0,0,active,18.1,0
