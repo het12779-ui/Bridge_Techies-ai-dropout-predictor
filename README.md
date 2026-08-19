@@ -86,8 +86,8 @@ This platform unifies **attendance, academic performance, learning behaviour, an
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/het12779-ui/ai-dropout-predictor.git
-cd ai-dropout-predictor
+git clone https://github.com/het12779-ui/Bridge_Techies-ai-dropout-predictor.git
+cd Bridge_Techies-ai-dropout-predictor
 
 # 2. Create environment file
 cp .env.example .env
