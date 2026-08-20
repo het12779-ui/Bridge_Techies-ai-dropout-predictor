@@ -1,7 +1,7 @@
 # 🎓 AI-Powered Academic Dropout Prediction & Intervention System
 > **Hackathon Submission | SDG 4: Quality Education**  
 > Internal Hackathon Round — August 2026  
-> Team: Hackathon-LDRP  
+> Team: BRIDGE_TECHIES  
 
 ---
 
