@@ -22,105 +22,113 @@ async def lifespan(app: FastAPI):
     print("[Lifespan] Initializing database schema...")
     Base.metadata.create_all(bind=engine)
 
-    # 2. Check if DB has students, otherwise auto-seed 500 records
+    # 2. Check if DB has students or old dataset (e.g. 2023), auto-seed 2026 records
     db = SessionLocal()
     try:
-        student_count = db.query(Student).count()
-        if student_count == 0:
-            print("[Lifespan] Database is empty. Seeding initial 500 synthetic student profiles...")
-            from app.scripts.generate_synthetic_data import generate_synthetic_dataset
+        import json
+        first_student = db.query(Student).first()
+        if not first_student or first_student.batch_year != 2026 or "LDRP2026" not in first_student.roll_number:
+            print("[Lifespan] Seeding 500 Batch 2026 student profiles into database...")
             from app.models.schema import (
                 AttendanceRecord, AcademicRecord, BehaviourRecord,
-                SocioEconomicSignal
+                SocioEconomicSignal, RiskScore, Intervention, ChatLog
             )
-            from app.api.v1.predict import generate_student_prediction
             
-            df = generate_synthetic_dataset(num_records=500, seed=42)
-            from app.models.schema import RiskScore
-            from app.core.rule_engine import RuleEngine
-
-            for _, row in df.iterrows():
-                s = Student(
-                    id=str(row["id"]),
-                    roll_number=str(row["roll_number"]),
-                    name=str(row["name"]),
-                    email=str(row["email"]),
-                    department=str(row["department"]),
-                    batch_year=int(row["batch_year"]),
-                    family_income_bracket=int(row["family_income_bracket"]),
-                    first_generation=bool(row["first_generation"])
-                )
-                db.add(s)
-                db.flush()
-
-                att = AttendanceRecord(
-                    student_id=s.id,
-                    current_pct=float(row["current_pct"]),
-                    absence_streak=int(row["absence_streak"]),
-                    monday_pattern=bool(row["monday_pattern"])
-                )
-                db.add(att)
-
-                acad = AcademicRecord(
-                    student_id=s.id,
-                    semester_gpa=float(row["semester_gpa"]),
-                    internal_test_avg=float(row["internal_test_avg"]),
-                    backlog_count=int(row["backlog_count"]),
-                    grade_trend=str(row["grade_trend"])
-                )
-                db.add(acad)
-
-                beh = BehaviourRecord(
-                    student_id=s.id,
-                    lms_login_recency_days=int(row["lms_login_recency_days"]),
-                    assignment_late_pct=float(row["assignment_late_pct"]),
-                    library_visits_monthly=int(row["library_visits_monthly"]),
-                    remedial_attendance_pct=float(row["remedial_attendance_pct"])
-                )
-                db.add(beh)
-
-                socio = SocioEconomicSignal(
-                    student_id=s.id,
-                    fee_delay_streak=int(row["fee_delay_streak"]),
-                    scholarship_status=str(row["scholarship_status"]),
-                    commute_distance_km=float(row["commute_distance_km"])
-                )
-                db.add(socio)
-
-                # Direct fast rule calculation for initial seeding
-                rule_tier, dp_score, reason = RuleEngine.evaluate(
-                    attendance_pct=float(row["current_pct"]),
-                    backlog_count=int(row["backlog_count"]),
-                    semester_gpa=float(row["semester_gpa"]),
-                    fee_delay_streak=int(row["fee_delay_streak"])
-                )
-
-                curr_pct = float(row["current_pct"])
-                gpa = float(row["semester_gpa"])
-                backlogs = int(row["backlog_count"])
-                lms_rec = int(row["lms_login_recency_days"])
-                late_p = float(row["assignment_late_pct"])
-                fee_d = int(row["fee_delay_streak"])
-
-                risk_entry = RiskScore(
-                    student_id=s.id,
-                    dp_score=dp_score,
-                    risk_tier=rule_tier,
-                    explanation=f"Flagged primarily due to: {reason}",
-                    engine_used="ML_Stacking_Ensemble",
-                    confidence=0.88,
-                    attendance_dim=round(max(0.0, min(100.0, curr_pct)), 1),
-                    academic_dim=round(max(0.0, min(100.0, (gpa * 10.0) - (backlogs * 12.0))), 1),
-                    behaviour_dim=round(max(0.0, min(100.0, 100.0 - (lms_rec * 3.0) - (late_p * 0.5))), 1),
-                    socio_dim=round(max(0.0, min(100.0, 100.0 - (fee_d * 22.0))), 1)
-                )
-                db.add(risk_entry)
-
+            # Clear old records
+            db.query(ChatLog).delete()
+            db.query(Intervention).delete()
+            db.query(RiskScore).delete()
+            db.query(SocioEconomicSignal).delete()
+            db.query(BehaviourRecord).delete()
+            db.query(AcademicRecord).delete()
+            db.query(AttendanceRecord).delete()
+            db.query(Student).delete()
             db.commit()
 
-            print(f"[Lifespan] Successfully seeded {df.shape[0]} students with multi-dimensional risk scores.")
+            root_json = os.path.join(os.path.dirname(__file__), "..", "..", "students_2026.json")
+            if not os.path.exists(root_json):
+                root_json = "students_2026.json"
+
+            dataset_students = []
+            if os.path.exists(root_json):
+                with open(root_json, "r", encoding="utf-8") as f:
+                    dataset_students = json.load(f)
+
+            if dataset_students:
+                for item in dataset_students:
+                    s = Student(
+                        id=str(item["id"]),
+                        roll_number=str(item["id"]),
+                        name=str(item["name"]),
+                        email=str(item.get("email", f"{item['name'].lower().replace(' ', '.')}@ldrphackathon.com")),
+                        department=str(item["department"]),
+                        batch_year=2026,
+                        family_income_bracket=3,
+                        first_generation=False
+                    )
+                    db.add(s)
+                    db.flush()
+
+                    att_pct = float(item.get("attendance", 75.0))
+                    att = AttendanceRecord(
+                        student_id=s.id,
+                        current_pct=att_pct,
+                        absence_streak=4 if att_pct < 60 else 0,
+                        monday_pattern=att_pct < 65
+                    )
+                    db.add(att)
+
+                    cgpa = float(item.get("gpa", 7.0))
+                    backlog = int(item.get("backlogSubjects", 0))
+                    acad = AcademicRecord(
+                        student_id=s.id,
+                        semester_gpa=cgpa,
+                        internal_test_avg=round(min(10.0, max(2.0, cgpa * 10)), 1),
+                        backlog_count=backlog,
+                        grade_trend="declining" if backlog > 0 else "stable"
+                    )
+                    db.add(acad)
+
+                    lms_days = int(item.get("lmsLastLoginDaysAgo", 1))
+                    beh = BehaviourRecord(
+                        student_id=s.id,
+                        lms_login_recency_days=lms_days,
+                        assignment_late_pct=round(min(100.0, lms_days * 3.5), 1),
+                        library_visits_monthly=2 if lms_days > 10 else 8,
+                        remedial_attendance_pct=50.0
+                    )
+                    db.add(beh)
+
+                    fee_status = item.get("feeStatus", "Clear")
+                    socio = SocioEconomicSignal(
+                        student_id=s.id,
+                        fee_delay_streak=2 if fee_status == "Pending" else 0,
+                        scholarship_status="none" if fee_status == "Pending" else "active",
+                        commute_distance_km=15.0
+                    )
+                    db.add(socio)
+
+                    tier_raw = item.get("riskLevel", "Low")
+                    tier_color = "Red" if tier_raw == "High" else ("Amber" if tier_raw == "Medium" else "Green")
+                    
+                    risk_entry = RiskScore(
+                        student_id=s.id,
+                        dp_score=float(item.get("dropoutProbability", 15.0)),
+                        risk_tier=tier_color,
+                        explanation=str(item.get("riskExplanation", "")),
+                        engine_used=str(item.get("engineUsed", "Rule+ML Blend")),
+                        confidence=0.88,
+                        attendance_dim=float(item.get("riskDimensions", {}).get("attendance", att_pct)),
+                        academic_dim=float(item.get("riskDimensions", {}).get("academic", cgpa * 10)),
+                        behaviour_dim=float(item.get("riskDimensions", {}).get("behaviour", 80.0)),
+                        socio_dim=float(item.get("riskDimensions", {}).get("socioEco", 85.0))
+                    )
+                    db.add(risk_entry)
+
+                db.commit()
+                print(f"[Lifespan] Successfully seeded {len(dataset_students)} Batch 2026 students.")
         else:
-            print(f"[Lifespan] Database already contains {student_count} student records.")
+            print(f"[Lifespan] Database already contains 2026 records ({db.query(Student).count()} students).")
     except Exception as e:
         print(f"[Lifespan] Error during auto-seeding: {e}")
     finally:

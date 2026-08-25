@@ -15,7 +15,8 @@ try:
         engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 except Exception:
     # Graceful fallback to SQLite for local development without Postgres
-    DATABASE_URL = "sqlite:///./dropout_predictor.db"
+    db_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "dropout_predictor.db")
+    DATABASE_URL = f"sqlite:///{db_path}"
     engine = create_engine(DATABASE_URL, connect_args={"check_same_thread": False})
 
 SessionLocal = sessionmaker(autocommit=False, autoflush=False, bind=engine)

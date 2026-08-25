@@ -11,7 +11,7 @@ class Settings(BaseSettings):
     # Dual database support: Postgres with SQLite fallback
     DATABASE_URL: str = os.getenv(
         "DATABASE_URL", 
-        "sqlite:///./dropout_system.db"
+        f"sqlite:///{os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'dropout_predictor.db')}"
     )
     
     # Agentic AI configuration
@@ -27,6 +27,7 @@ class Settings(BaseSettings):
 
     class Config:
         case_sensitive = True
+        extra = "ignore"
         env_file = ".env"
 
 settings = Settings()

@@ -44,9 +44,8 @@ def generate_synthetic_dataset(num_records: int = 500, seed: int = 42) -> pd.Dat
     for i in range(1, num_records + 1):
         dept = random.choice(DEPARTMENTS)
         dept_code = DEPT_PREFIX[dept]
-        batch_year = random.choice([2022, 2023, 2024, 2025])
-        year_short = str(batch_year)[2:]
-        roll_number = f"{year_short}BE{dept_code}{i:03d}"
+        batch_year = 2026
+        roll_number = f"LDRP2026{dept_code}{i:03d}"
         
         first = random.choice(FIRST_NAMES)
         last = random.choice(LAST_NAMES)
