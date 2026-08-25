@@ -143,7 +143,7 @@ const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
                       <div className="text-[11px] text-slate-500">Batch {s.batch_year}</div>
                     </td>
 
-                    <td className="py-3.5 px-4">
+                    <td className="py-3.5 px-4 whitespace-nowrap">
                       <RiskBadge tier={tier} score={score} size="md" />
                     </td>
 

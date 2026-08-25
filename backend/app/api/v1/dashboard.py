@@ -44,14 +44,19 @@ def get_dashboard_stats(
         red_count=red_count,
         amber_count=amber_count,
         green_count=green_count,
+        high_risk=red_count,
+        medium_risk=amber_count,
+        low_risk=green_count,
         avg_dp_score=avg_dp,
         active_interventions=active_interventions,
+        pending_interventions=active_interventions,
         escalated_count=escalated_count,
         red_trend=-4.2,   # Simulated 4-week trend improvements
         amber_trend=-2.1,
         green_trend=+6.3
     )
 
+@router.get("/department-risk")
 @router.get("/trends")
 def get_department_trends(
     db: Session = Depends(get_db),

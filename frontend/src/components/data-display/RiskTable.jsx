@@ -71,7 +71,7 @@ export const RiskTable = ({ students, loading }) => {
                   <span className="font-medium text-slate-700">{student.latest_risk?.dp_score || 0}%</span>
                 </div>
               </td>
-              <td className="px-6 py-4">
+              <td className="px-6 py-4 whitespace-nowrap">
                 <RiskBadge tier={student.latest_risk?.risk_tier || 'green'} size="sm" />
               </td>
               <td className="px-6 py-4 text-slate-600 max-w-xs truncate">

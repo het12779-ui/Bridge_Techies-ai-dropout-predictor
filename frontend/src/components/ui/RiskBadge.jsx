@@ -5,7 +5,6 @@ import { cn } from '@/utils/cn';
  * RiskBadge Component
  * @param {'green' | 'amber' | 'red'} tier
  * @param {'sm' | 'md' | 'lg'} size
- * Exact replication of Slitch component
  */
 export const RiskBadge = ({ tier = 'green', size = 'sm', showDot = true, className }) => {
   const normalizedTier = String(tier || '').toLowerCase().includes('red') || String(tier || '').toLowerCase().includes('high')
@@ -27,9 +26,9 @@ export const RiskBadge = ({ tier = 'green', size = 'sm', showDot = true, classNa
   };
 
   const sizeStyles = {
-    sm: 'h-5 px-2 text-xs gap-1.5',
-    md: 'h-6 px-2.5 text-xs gap-1.5',
-    lg: 'h-7 px-3 text-sm gap-2',
+    sm: 'h-6 px-2.5 text-xs gap-1.5',
+    md: 'h-7 px-3 text-xs gap-1.5',
+    lg: 'h-8 px-3.5 text-sm gap-2',
   };
 
   const dotSizes = {
@@ -47,7 +46,7 @@ export const RiskBadge = ({ tier = 'green', size = 'sm', showDot = true, classNa
   return (
     <span
       className={cn(
-        'inline-flex items-center rounded-pill border font-medium select-none shrink-0',
+        'inline-flex items-center justify-center rounded-full border font-medium select-none shrink-0 whitespace-nowrap leading-none',
         tierStyles[normalizedTier],
         sizeStyles[size],
         className
@@ -56,13 +55,13 @@ export const RiskBadge = ({ tier = 'green', size = 'sm', showDot = true, classNa
       {showDot && (
         <span
           className={cn(
-            'rounded-full',
+            'rounded-full shrink-0',
             dotSizes[size],
             dotStyles[normalizedTier]
           )}
         />
       )}
-      {labelMap[normalizedTier]}
+      <span className="whitespace-nowrap leading-none">{labelMap[normalizedTier]}</span>
     </span>
   );
 };

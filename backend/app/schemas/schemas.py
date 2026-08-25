@@ -167,8 +167,12 @@ class DashboardStats(BaseModel):
     red_count: int
     amber_count: int
     green_count: int
+    high_risk: Optional[int] = None
+    medium_risk: Optional[int] = None
+    low_risk: Optional[int] = None
     avg_dp_score: float
     active_interventions: int
+    pending_interventions: Optional[int] = None
     escalated_count: int
     red_trend: float = 0.0 # week-over-week % delta
     amber_trend: float = 0.0

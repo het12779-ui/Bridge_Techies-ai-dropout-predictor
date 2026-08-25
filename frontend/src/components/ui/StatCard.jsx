@@ -9,6 +9,7 @@ import { cn } from '@/utils/cn';
 export const StatCard = ({
   icon: IconComponent,
   iconName,
+  iconColor,
   title,
   value,
   delta,
@@ -19,11 +20,11 @@ export const StatCard = ({
   return (
     <div className={cn('bg-white border border-slate-200 rounded-card shadow-soft p-5 flex flex-col justify-between transition-all duration-150 hover:shadow-hover', className)}>
       <div className="flex items-center justify-between">
-        <div className="w-10 h-10 rounded-lg bg-slate-100 flex items-center justify-center text-slate-600">
+        <div className={cn("w-10 h-10 rounded-lg flex items-center justify-center text-slate-600", iconColor ? `${iconColor} text-white` : "bg-slate-100")}>
           {IconComponent ? (
-            <IconComponent className="w-5 h-5 text-slate-600 stroke-[2px]" />
+            <IconComponent className={cn("w-5 h-5 stroke-[2px]", iconColor ? "text-white" : "text-slate-600")} />
           ) : iconName ? (
-            <span className="material-symbols-outlined text-xl text-slate-600">{iconName}</span>
+            <span className="material-symbols-outlined text-xl">{iconName}</span>
           ) : null}
         </div>
         <span className="text-xs font-medium text-slate-500 uppercase tracking-wider font-sans">

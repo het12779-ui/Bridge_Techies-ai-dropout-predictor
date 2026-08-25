@@ -42,6 +42,7 @@ class StudentCreate(StudentBase):
 class StudentOut(StudentBase):
     id: UUID
     created_at: datetime
+    latest_risk: Optional[dict] = None
     class Config:
         from_attributes = True
 

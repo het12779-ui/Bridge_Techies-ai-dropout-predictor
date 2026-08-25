@@ -91,7 +91,35 @@ def get_students(
         query = query.filter(models.Student.id.in_(student_ids))
     
     students = query.offset(skip).limit(limit).all()
-    return students
+    
+    # Attach latest risk scores
+    from sqlalchemy import func
+    subquery = db.query(
+        models.RiskScore.student_id,
+        func.max(models.RiskScore.created_at).label('max_date')
+    ).group_by(models.RiskScore.student_id).subquery()
+    
+    latest_risks = {
+        r.student_id: {
+            "dp_score": r.dp_score,
+            "risk_tier": r.risk_tier,
+            "explanation": r.explanation,
+            "engine_used": r.engine_used
+        }
+        for r in db.query(models.RiskScore).join(
+            subquery,
+            (models.RiskScore.student_id == subquery.c.student_id) &
+            (models.RiskScore.created_at == subquery.c.max_date)
+        ).all()
+    }
+    
+    result = []
+    for s in students:
+        s_dict = schemas.StudentOut.model_validate(s) if hasattr(schemas.StudentOut, 'model_validate') else schemas.StudentOut.from_orm(s)
+        s_dict.latest_risk = latest_risks.get(s.id)
+        result.append(s_dict)
+        
+    return result
 
 @app.get("/api/v1/students/{student_id}", response_model=schemas.StudentDetail)
 def get_student(

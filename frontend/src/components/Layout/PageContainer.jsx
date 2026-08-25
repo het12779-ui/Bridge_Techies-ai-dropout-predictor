@@ -12,7 +12,7 @@ export const PageContainer = ({
   actions,
 }) => {
   return (
-    <div className={cn('p-4 lg:p-6 max-w-[1440px] mx-auto w-full flex flex-col gap-6 animate-fade-in-up', className)}>
+    <div className={cn('max-w-[1440px] mx-auto w-full flex flex-col gap-6 animate-fade-in-up', className)}>
       {(title || actions) && (
         <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pb-2">
           <div>

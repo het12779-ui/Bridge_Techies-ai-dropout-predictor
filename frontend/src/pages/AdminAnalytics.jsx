@@ -29,7 +29,7 @@ const AdminAnalytics = () => {
   }
 
   return (
-    <div className="space-y-6 animate-fade-in p-6">
+    <div className="space-y-6 animate-fade-in">
       <div>
         <h1 className="text-2xl font-bold text-slate-900">Admin Analytics</h1>
         <p className="text-sm text-slate-500 mt-1">Institution-wide student success metrics</p>

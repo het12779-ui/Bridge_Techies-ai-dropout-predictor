@@ -11,6 +11,7 @@ import ChatInterface from '@/pages/ChatInterface';
 import InterventionLog from '@/pages/InterventionLog';
 import AdminAnalytics from '@/pages/AdminAnalytics';
 import Settings from '@/pages/Settings';
+import Profile from '@/pages/Profile';
 
 export const AppRouter = () => {
   return (
@@ -29,6 +30,7 @@ export const AppRouter = () => {
           <Route path="/chat/:studentId" element={<ChatInterface />} />
           <Route path="/interventions" element={<InterventionLog />} />
           <Route path="/settings" element={<Settings />} />
+          <Route path="/profile" element={<Profile />} />
 
           {/* Admin Only Routes */}
           <Route element={<ProtectedRoute allowedRoles={['admin']} />}>
