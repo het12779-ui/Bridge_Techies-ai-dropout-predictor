@@ -31,6 +31,9 @@ import random
 import csv
 import json
 import uuid
+from datetime import datetime, timedelta
+
+SEED_UPLOAD_DATE = (datetime.now() - timedelta(days=1)).strftime("%d-%m-%y")
 
 # ----------------------------------------------------------------------
 # 1. PER-FACTOR DP LOOKUP TABLES  (fractions, i.e. 0.60 == 60%)
@@ -243,7 +246,9 @@ def generate_student(idx: int, rng_seed_offset: int):
         "student_id": sid,
         "name": name,
         "department": DEPT_FULL[dept],
+        "stream": DEPT_FULL[dept],
         "batch": 2026,
+        "uploadedAt": SEED_UPLOAD_DATE,
         "attendance_pct": attendance_pct,
         "cgpa": cgpa,
         "lms_last_login_days_ago": lms_days,
@@ -288,9 +293,12 @@ def to_frontend_object(r: dict) -> dict:
         "name": r["name"],
         "email": f"{r['name'].lower().replace(' ', '.')}@ldrphackathon.com",
         "department": r["department"],
+        "stream": r["department"],
         "batch": r["batch"],
         "batch_year": r["batch"],
         "batchYear": r["batch"],
+        "uploadedAt": SEED_UPLOAD_DATE,
+        "uploaded_at": SEED_UPLOAD_DATE,
         "riskLevel": r["risk_level"],           # "Low" | "Medium" | "High"
         "risk_level": r["risk_level"],
         "risk_tier": tier_color,                # "red" | "amber" | "green"

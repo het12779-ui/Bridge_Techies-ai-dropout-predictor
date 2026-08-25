@@ -496,40 +496,21 @@ def get_chat_history(
     ).order_by(models.ChatLog.created_at.asc()).all()
     return messages
 
-# ==================== ADMIN UPLOAD ====================
+# ==================== ADMIN / BULK UPLOAD ====================
+import bulk_upload_handler
+
+@app.post("/api/v1/students/bulk-upload")
+@app.post("/api/students/bulk-upload")
 @app.post("/api/v1/admin/upload-csv")
-async def upload_csv(
+@app.post("/admin/upload-csv")
+async def bulk_upload_students_route(
     file: UploadFile = File(...),
-    db: Session = Depends(get_db),
-    current_user = Depends(auth.get_current_active_user)
+    stream: Optional[str] = Form(None),
+    db: Session = Depends(get_db)
 ):
-    if current_user.role != "admin":
-        raise HTTPException(status_code=403, detail="Admin access required")
-    
-    import csv
-    import io
-    
     contents = await file.read()
-    decoded = contents.decode('utf-8')
-    reader = csv.DictReader(io.StringIO(decoded))
-    
-    count = 0
-    for row in reader:
-        student = models.Student(
-            id=uuid.uuid4(),
-            roll_number=row.get('roll_number', f"AUTO{count}"),
-            name=row.get('name', 'Unknown'),
-            email=row.get('email', ''),
-            department=row.get('department', 'General'),
-            batch_year=int(row.get('batch_year', 2024)),
-            family_income_bracket=int(row.get('family_income_bracket', 3)),
-            first_generation=row.get('first_generation', 'false').lower() == 'true'
-        )
-        db.add(student)
-        count += 1
-    
-    db.commit()
-    return {"message": f"Successfully uploaded {count} students"}
+    stream_val = stream or "General"
+    return bulk_upload_handler.process_bulk_upload(stream_val, contents, db)
 
 if __name__ == "__main__":
     import uvicorn

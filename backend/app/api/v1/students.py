@@ -11,9 +11,20 @@ from app.schemas.schemas import (
     StudentListItem, StudentDetail, RiskScoreBase,
     AttendanceRecordBase, AcademicRecordBase, BehaviourRecordBase, SocioEconomicSignalBase
 )
-from app.core.auth import get_current_user
+from fastapi import APIRouter, Depends, HTTPException, Query, UploadFile, File, Form
+import bulk_upload_handler
 
 router = APIRouter(prefix="/students", tags=["Students"])
+
+@router.post("/bulk-upload")
+async def bulk_upload_students_v1(
+    file: UploadFile = File(...),
+    stream: Optional[str] = Form(None),
+    db: Session = Depends(get_db)
+):
+    contents = await file.read()
+    stream_val = stream or "General"
+    return bulk_upload_handler.process_bulk_upload(stream_val, contents, db)
 
 @router.get("", response_model=List[StudentListItem])
 def list_students(

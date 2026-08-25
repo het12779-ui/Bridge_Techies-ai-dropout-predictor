@@ -143,7 +143,9 @@ def seed_database(force_reseed=False):
                 name=item["name"],
                 email=item.get("email", f"{item['name'].lower().replace(' ', '.')}@ldrphackathon.com"),
                 department=item["department"],
+                stream=item.get("stream", item["department"]),
                 batch_year=item.get("batch", 2026),
+                uploaded_at=item.get("uploadedAt", (datetime.now() - timedelta(days=1)).strftime("%d-%m-%y")),
                 family_income_bracket=3,
                 first_generation=False
             )

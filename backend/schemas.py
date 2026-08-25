@@ -32,7 +32,10 @@ class StudentBase(BaseModel):
     name: str
     email: str
     department: str
+    stream: Optional[str] = None
     batch_year: int
+    uploaded_at: Optional[str] = None
+    uploadedAt: Optional[str] = None
     family_income_bracket: int = 3
     first_generation: bool = False
 

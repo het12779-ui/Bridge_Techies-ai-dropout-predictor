@@ -9,6 +9,7 @@ import {
   MessageSquare
 } from 'lucide-react';
 import RiskBadge from '../Common/RiskBadge';
+import { sortStudents } from '../../utils/sortByUploadRecency';
 
 const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
   const [search, setSearch] = useState('');
@@ -16,25 +17,22 @@ const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
   const [deptFilter, setDeptFilter] = useState('ALL');
   const [sortOrder, setSortOrder] = useState('desc'); // 'desc' or 'asc' for DP score
 
-  const departments = Array.from(new Set(students.map((s) => s.department)));
+  const departments = Array.from(new Set(students.map((s) => s.department || s.stream)));
 
-  const filteredStudents = students
+  const baseSorted = sortStudents(students);
+
+  const filteredStudents = baseSorted
     .filter((s) => {
       const matchSearch =
-        s.name.toLowerCase().includes(search.toLowerCase()) ||
-        s.roll_number.toLowerCase().includes(search.toLowerCase()) ||
-        s.email.toLowerCase().includes(search.toLowerCase());
+        (s.name || '').toLowerCase().includes(search.toLowerCase()) ||
+        (s.roll_number || s.rollNumber || '').toLowerCase().includes(search.toLowerCase()) ||
+        (s.email || '').toLowerCase().includes(search.toLowerCase());
 
-      const sTier = s.latest_risk?.risk_tier || 'Green';
+      const sTier = s.latest_risk?.risk_tier || s.riskLevel || 'Green';
       const matchTier = tierFilter === 'ALL' || sTier.toLowerCase() === tierFilter.toLowerCase();
-      const matchDept = deptFilter === 'ALL' || s.department === deptFilter;
+      const matchDept = deptFilter === 'ALL' || (s.department || s.stream) === deptFilter;
 
       return matchSearch && matchTier && matchDept;
-    })
-    .sort((a, b) => {
-      const scoreA = a.latest_risk?.dp_score || 0;
-      const scoreB = b.latest_risk?.dp_score || 0;
-      return sortOrder === 'desc' ? scoreB - scoreA : scoreA - scoreB;
     });
 
   return (
@@ -85,15 +83,6 @@ const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
               </option>
             ))}
           </select>
-
-          {/* Sort order button */}
-          <button
-            onClick={() => setSortOrder(sortOrder === 'desc' ? 'asc' : 'desc')}
-            className="flex items-center gap-1 px-3 py-1.5 bg-slate-950/60 border border-slate-800 rounded-xl text-xs text-slate-300 hover:text-slate-100 transition-colors"
-          >
-            <ArrowUpDown className="w-3.5 h-3.5" />
-            <span>Score: {sortOrder === 'desc' ? 'High → Low' : 'Low → High'}</span>
-          </button>
         </div>
       </div>
 
@@ -104,6 +93,7 @@ const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
             <tr>
               <th className="py-3 px-4">Student Info</th>
               <th className="py-3 px-4">Department & Batch</th>
+              <th className="py-3 px-4">Uploaded On</th>
               <th className="py-3 px-4">Dropout Risk (DP)</th>
               <th className="py-3 px-4">Primary SHAP / Rule Driver</th>
               <th className="py-3 px-4 text-right">Actions</th>
@@ -139,8 +129,12 @@ const RiskTable = ({ students, onSelectStudent, onOpenChat }) => {
                     </td>
 
                     <td className="py-3.5 px-4 text-slate-300">
-                      <div className="font-medium">{s.department}</div>
-                      <div className="text-[11px] text-slate-500">Batch {s.batch_year}</div>
+                      <div className="font-medium">{s.department || s.stream}</div>
+                      <div className="text-[11px] text-slate-500">Batch {s.batch_year || s.batch || 2026}</div>
+                    </td>
+
+                    <td className="py-3.5 px-4 text-slate-400 font-mono text-[11px]">
+                      {s.uploadedAt || s.uploaded_at || 'Yesterday'}
                     </td>
 
                     <td className="py-3.5 px-4 whitespace-nowrap">
